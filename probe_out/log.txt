@@ -10,8 +10,8 @@
 {"providers":["line","google"]}
 == LIVE: data with a made-up key (401 = database answers)
 401
-== STAGING: account theme in the served page (sakura block, theme switch)
-6
+== STAGING: account theme in the served page (shime block, notes)
+12
 == STAGING: サイド view in the served page
 1
 == STAGING: share page markup
