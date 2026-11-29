@@ -1,5 +1,11 @@
 == LIVE: account page in the served page
 1
+== LIVE: サイド view, 解説 pane, share page
+1
+1
+1
+== LIVE: unknown shared link (404 expected)
+404
 == LIVE: config
 {"providers":["line","google"]}
 == LIVE: data with a made-up key (401 = database answers)
