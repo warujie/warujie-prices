@@ -4,6 +4,8 @@
 {"providers":["line","google"]}
 == LIVE: data with a made-up key (401 = database answers)
 401
+== STAGING: 解説 pane in the served page
+1
 == STAGING: share page markup
 1
 == STAGING: an unknown shared link (404 expected)
