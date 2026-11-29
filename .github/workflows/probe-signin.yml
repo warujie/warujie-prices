@@ -19,6 +19,7 @@ jobs:
           echo "== LIVE: unknown shared link (404 expected)"; curl -sS -o /dev/null -A "warujie.jp probe" -H "Origin: $L" -w '%{http_code}\n' "$L/api/account/shared/AAAAAAAAAA"
           echo "== LIVE: config"; curl -sS -A "warujie.jp probe" "$L/api/account/config"; echo
           echo "== LIVE: data with a made-up key (401 = database answers)"; curl -sS -o /dev/null -A "warujie.jp probe" -H "Origin: $L" -H "Authorization: Bearer AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" -w '%{http_code}\n' "$L/api/account/data"
+          echo "== STAGING: account theme in the served page (sakura block, theme switch)"; curl -sS -A "warujie.jp probe" --compressed "$S/?view=account" | grep -c 'data-theme="sakura"\|warujie-acct-theme-off'
           echo "== STAGING: サイド view in the served page"; curl -sS -A "warujie.jp probe" --compressed "$S/?view=import" | grep -c 'id="impNSbg"'
           echo "== STAGING: share page markup"; curl -sS -A "warujie.jp probe" --compressed "$S/?view=shared&s=AAAAAAAAAA" | grep -c 'id="sharedView"'
           echo "== STAGING: an unknown shared link (404 expected)"; curl -sS -o /dev/null -A "warujie.jp probe" -H "Origin: $S" -w '%{http_code}\n' "$S/api/account/shared/AAAAAAAAAA"
