@@ -1,0 +1,4 @@
+round 2 is on the test site after 60 s
+binder link length 210
+phone width 390
+binder phone width 390
