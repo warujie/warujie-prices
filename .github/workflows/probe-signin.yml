@@ -12,6 +12,9 @@ jobs:
           (
           S=https://staging-warujie.warujie-mtg.workers.dev
           W=https://warujie.jp
+          sleep 180
+          echo "== new account page in the served page: count of accountView"; curl -sS -A "warujie.jp probe" --compressed "$S/?view=account" | grep -c 'id="accountView"'
+          echo "== /api/account/me with a made-up key (staging): 401 expected"; curl -sS -o /dev/null -A "warujie.jp probe" -H "Origin: $S" -H "Authorization: Bearer AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" -w '%{http_code}\n' "$S/api/account/me"
           echo "== config (staging)"; curl -sS -A "warujie.jp probe" "$S/api/account/config"; echo
           for p in line google; do
             echo "== start $p (staging): status and where it goes (query keys only)"
