@@ -17,6 +17,7 @@ jobs:
           echo "== LIVE: account page in the served page"; curl -sS -A "warujie.jp probe" --compressed "$L/?view=account" | grep -c 'id="accountView"'
           echo "== LIVE: config"; curl -sS -A "warujie.jp probe" "$L/api/account/config"; echo
           echo "== LIVE: data with a made-up key (401 = database answers)"; curl -sS -o /dev/null -A "warujie.jp probe" -H "Origin: $L" -H "Authorization: Bearer AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" -w '%{http_code}\n' "$L/api/account/data"
+          echo "== STAGING: 解説 pane in the served page"; curl -sS -A "warujie.jp probe" --compressed "$S/?view=import" | grep -c 'id="impPaneNotes"'
           echo "== STAGING: share page markup"; curl -sS -A "warujie.jp probe" --compressed "$S/?view=shared&s=AAAAAAAAAA" | grep -c 'id="sharedView"'
           echo "== STAGING: an unknown shared link (404 expected)"; curl -sS -o /dev/null -A "warujie.jp probe" -H "Origin: $S" -w '%{http_code}\n' "$S/api/account/shared/AAAAAAAAAA"
           echo "== STAGING: noindex on shared pages"; curl -sS -o /dev/null -D - -A "warujie.jp probe" "$S/?view=shared&s=AAAAAAAAAA" | grep -i x-robots
