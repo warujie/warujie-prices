@@ -4,6 +4,12 @@
 {"providers":["line","google"]}
 == LIVE: data with a made-up key (401 = database answers)
 401
+== STAGING: share page markup
+1
+== STAGING: an unknown shared link (404 expected)
+404
+== STAGING: noindex on shared pages
+x-robots-tag: noindex
 == new account page in the served page: count of accountView
 1
 == /api/account/me with a made-up key (staging): 401 expected
