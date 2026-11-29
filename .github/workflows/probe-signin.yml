@@ -13,6 +13,10 @@ jobs:
           S=https://staging-warujie.warujie-mtg.workers.dev
           W=https://warujie.jp
           sleep 180
+          L=https://warujie.warujie-mtg.workers.dev
+          echo "== LIVE: account page in the served page"; curl -sS -A "warujie.jp probe" --compressed "$L/?view=account" | grep -c 'id="accountView"'
+          echo "== LIVE: config"; curl -sS -A "warujie.jp probe" "$L/api/account/config"; echo
+          echo "== LIVE: data with a made-up key (401 = database answers)"; curl -sS -o /dev/null -A "warujie.jp probe" -H "Origin: $L" -H "Authorization: Bearer AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" -w '%{http_code}\n' "$L/api/account/data"
           echo "== new account page in the served page: count of accountView"; curl -sS -A "warujie.jp probe" --compressed "$S/?view=account" | grep -c 'id="accountView"'
           echo "== /api/account/me with a made-up key (staging): 401 expected"; curl -sS -o /dev/null -A "warujie.jp probe" -H "Origin: $S" -H "Authorization: Bearer AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" -w '%{http_code}\n' "$S/api/account/me"
           echo "== config (staging)"; curl -sS -A "warujie.jp probe" "$S/api/account/config"; echo
