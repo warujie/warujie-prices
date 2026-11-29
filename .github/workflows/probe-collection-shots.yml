@@ -1,17 +1,22 @@
-name: Probe collection screenshots
+name: Probe live site
 on: push
 permissions: { contents: write }
 jobs:
-  shots:
+  live:
     if: github.ref == 'refs/heads/claude/project-thread-hmwbm4'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: '20' }
       - run: |
           mkdir -p probe_out
-          ( cd probe && npm init -y >/dev/null && npm i playwright@1.49.1 && npx playwright install --with-deps chromium && sudo apt-get install -y fonts-noto-cjk >/dev/null ) > probe_out/setup.txt 2>&1 || true
-          ( cd probe && node shots.js && mv probe_out/* ../probe_out/ ) >> probe_out/log_run.txt 2>&1 || true
+          ( for i in $(seq 1 20); do
+              curl -s --compressed -A "warujie-probe" "https://warujie.warujie-mtg.workers.dev/?view=collection" -o live.html
+              h=$(sha256sum live.html | cut -c1-64)
+              echo "try $i $(date -u +%H:%M:%S) sha $h binderView=$(grep -c 'id=\"binderView\"' live.html) collView=$(grep -c 'collectionView' live.html) adslot=$(grep -c 'ad-slot' live.html)"
+              grep -q 'id="binderView"' live.html && break
+              sleep 30
+            done
+            curl -sI "https://warujie.warujie-mtg.workers.dev/?view=binder&b=jx" | grep -i -E 'x-robots|HTTP/'
+          ) > probe_out/live.txt 2>&1 || true
           git config user.name probe; git config user.email probe@users.noreply.github.com
           git add probe_out && git commit -m "probe result [skip ci]" && git push
