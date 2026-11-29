@@ -22,7 +22,7 @@ const log = (...a) => { console.log(...a); fs.appendFileSync('probe_out/log.txt'
   for (let i = 0; i < 40; i++) {
     let html = '';
     try { html = await (await fetch(SITE + '?view=collection&t=' + Date.now(), { headers: { 'User-Agent': 'Mozilla/5.0 warujie.jp screenshot probe' } })).text(); } catch (e) { html = ''; }
-    if (html.includes('id="collView"')) { log('collection page is on the test site after', i * 20, 's'); break; }
+    if (html.includes("scan.js?v=3")) { log('collection page is on the test site after', i * 20, 's'); break; }
     if (i === 39) log('collection page NOT found on the test site');
     await new Promise(r => setTimeout(r, 20000));
   }
