@@ -1,3 +1,7 @@
+== new account page in the served page: count of accountView
+1
+== /api/account/me with a made-up key (staging): 401 expected
+401
 == config (staging)
 {"providers":["line","google"]}
 == start line (staging): status and where it goes (query keys only)
