@@ -21,7 +21,7 @@ jobs:
           echo "== LIVE: data with a made-up key (401 = database answers)"; curl -sS -o /dev/null -A "warujie.jp probe" -H "Origin: $L" -H "Authorization: Bearer AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" -w '%{http_code}\n' "$L/api/account/data"
           echo "== STAGING: account theme in the served page (shime block, notes)"; curl -sS -A "warujie.jp probe" --compressed "$S/?view=account" | grep -c 'data-theme="shime"\|SHIME_NOTES'
           echo "== STAGING: dinosaur picture (200 expected)"; curl -sS -o /dev/null -A "warujie.jp probe" -w '%{http_code} %{content_type}\n' "$S/themes/shime-dino.webp"
-          echo "== STAGING: shimeDino in the page"; curl -sS -A "warujie.jp probe" --compressed "$S/" | grep -c 'shimeScanVoice\|AMI'
+          echo "== STAGING: shimeDino in the page"; curl -sS -A "warujie.jp probe" --compressed "$S/" | grep -c 'amiNameWalk\|amiVoiceTest'
           echo "== STAGING: dinosaur picture (size)"; curl -sS -o /dev/null -w "%{http_code} %{size_download}\n" -A "warujie.jp probe" "$S/themes/shime-dino.webp"
           echo "== STAGING: サイド view in the served page"; curl -sS -A "warujie.jp probe" --compressed "$S/?view=import" | grep -c 'id="impNSbg"'
           echo "== STAGING: share page markup"; curl -sS -A "warujie.jp probe" --compressed "$S/?view=shared&s=AAAAAAAAAA" | grep -c 'id="sharedView"'
