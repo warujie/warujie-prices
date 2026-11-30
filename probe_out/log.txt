@@ -15,7 +15,7 @@
 == STAGING: dinosaur picture (200 expected)
 200 image/webp
 == STAGING: shimeDino in the page
-3
+5
 == STAGING: dinosaur picture (size)
 200 130300
 == STAGING: サイド view in the served page
