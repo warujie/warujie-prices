@@ -11,11 +11,11 @@
 == LIVE: data with a made-up key (401 = database answers)
 401
 == STAGING: account theme in the served page (shime block, notes)
-23
+25
 == STAGING: dinosaur picture (200 expected)
 200 image/webp
 == STAGING: shimeDino in the page
-4
+8
 == STAGING: サイド view in the served page
 1
 == STAGING: share page markup
