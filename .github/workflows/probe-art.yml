@@ -1,0 +1,26 @@
+# Throwaway probe (life counter screenshots): fetches a few cards' art crops from Scryfall's image server and commits
+# them to this branch. Delete the branch when done.
+name: probe art
+on:
+  push:
+    branches: [claude/project-thread-rszchz]
+    paths: [probe_art_ids.txt, .github/workflows/probe-art.yml]
+permissions:
+  contents: write
+jobs:
+  art:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch art crops
+        run: |
+          mkdir -p probe_art
+          ( while read id; do
+              a=${id:0:1}; b=${id:1:1}
+              curl -sS -f -A "warujie.jp screenshot probe" -o "probe_art/$id.jpg" "https://cards.scryfall.io/art_crop/front/$a/$b/$id.jpg" || echo "fail $id"
+              sleep 0.2
+            done < probe_art_ids.txt ) > probe_art/log.txt 2>&1 || true
+      - name: Commit
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add probe_art && git commit -m "probe: art crops [skip ci]" && git push
