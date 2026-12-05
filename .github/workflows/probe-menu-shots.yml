@@ -1,4 +1,4 @@
-name: Probe deck menu shots (throwaway)
+name: Probe live check (throwaway)
 on: push
 permissions: { contents: write }
 jobs:
@@ -7,11 +7,9 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: '3.12' }
       - run: |
           mkdir -p probe_out
-          ( pip install playwright==1.55.0 && python -m playwright install --with-deps chromium && python probe/menu_shots.py ) > probe_out/log.txt 2>&1 || true
-          cat probe_out/log.txt | tail -40
+          ( curl -s --compressed -A "Mozilla/5.0 warujie-probe" https://warujie.warujie-mtg.workers.dev/ -o live.html; echo "size $(wc -c < live.html)"; echo "deckMenuAct: $(grep -c 'function deckMenuAct' live.html)"; echo "dm-foil: $(grep -c 'dm-foil' live.html)"; echo "lifefriends: $(grep -c "id: 'lifefriends'" live.html)" ) > probe_out/live.txt 2>&1 || true
+          cat probe_out/live.txt
           git config user.name probe; git config user.email probe@users.noreply.github.com
           git add probe_out && git commit -m "probe result [skip ci]" && git push
