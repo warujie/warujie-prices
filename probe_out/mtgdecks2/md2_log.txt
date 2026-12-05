@@ -1,0 +1,3 @@
+200 59107 /pages/terms
+200 42890 /pages/faq
+200 40320 /pages/guidelines
