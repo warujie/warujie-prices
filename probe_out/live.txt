@@ -1,0 +1,4 @@
+size 2039049
+deckMenuAct: 1
+dm-foil: 4
+lifefriends: 1
