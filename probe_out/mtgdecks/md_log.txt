@@ -1,4 +1,0 @@
-200 4120 https://mtgdecks.net/robots.txt -> robots.txt
-200 92950 https://mtgdecks.net/ -> home.html
-legal-ish links: []
-200 94839 https://mtgdecks.net/Pioneer/hareruya-daily-tournaments-tournament-79563 -> hareruya_event.html

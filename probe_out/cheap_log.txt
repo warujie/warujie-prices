@@ -1,2 +1,0 @@
-bulk https://data.scryfall.io/default-cards/default-cards-20261204220629.jsonl.gz 81361789
-cards 35868
