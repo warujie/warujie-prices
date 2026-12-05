@@ -1,0 +1,3 @@
+cards 1933
+images 2218
+symbols 84
