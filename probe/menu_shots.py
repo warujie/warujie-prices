@@ -54,7 +54,7 @@ with sync_playwright() as p:
         log("menu text:", page.inner_text("#cardHold .dm-panel"))
         page.click("#cardHold [data-dm='step:+:side']"); page.wait_for_timeout(800)
         page.screenshot(path=OUT + "3b-phone-menu-after-plus-sideboard.png")
-        page.click("#cardHold [data-dm='fin:f']"); page.wait_for_timeout(800)
+        page.click("#cardHold .dm-foil input"); page.wait_for_timeout(800)
         page.screenshot(path=OUT + "3c-phone-menu-foil.png")
         page.keyboard.press("Escape"); page.wait_for_timeout(300)
         page.evaluate("document.querySelector('#importBody [data-imp-act=\"more\"][data-ip=\"side\"]').scrollIntoView({ block: 'center' })")
