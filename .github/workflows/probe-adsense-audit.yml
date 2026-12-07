@@ -1,0 +1,21 @@
+name: probe adsense audit
+on:
+  push:
+    branches: [probe-adsense-audit]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: ( python3 probe/adsense_audit.py ) > probe/log_fetch.txt 2>&1 || true
+      - run: ( npm i --no-save playwright@1.49.1 && npx playwright install --with-deps chromium && node probe/adsense_render.mjs ) > probe/log_render.txt 2>&1 || true
+      - run: |
+          git config user.name probe; git config user.email probe@users.noreply.github.com
+          rm -rf node_modules package-lock.json
+          git add probe && git commit -m "probe results [skip ci]" && git push
