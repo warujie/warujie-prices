@@ -1,0 +1,276 @@
+{
+ "googlebot /": {
+  "status": 200,
+  "bytes": 1978523,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/",
+  "title": "悪知恵（warujie）— 効果テキストで探せるMTGカード検索",
+  "crawler_text": "",
+  "about_raw_text": "このサイトについて データの出典とライセンス 悪知恵は次のデータとサービスを使っています。各サービスの条件（ライセンス・利用規約）に沿って使っており、ショップの在庫や価格は許可を得たお店のものだけを載せています。 プライバシー 価格と情報について ファンコンテンツ・ポリシー 悪知恵 (Warujie) is unofficial Fan Content permitted under the Fan Content Policy . Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. お問い合わせ ご意見・不具合・掲載の停止のご依頼は、こちらのアドレスへどうぞ： … お問い合わせフォームから送る <!-- the contact form"
+ },
+ "googlebot /?view=about": {
+  "status": 200,
+  "bytes": 1978535,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=about",
+  "title": "悪知恵（warujie）— 効果テキストで探せるMTGカード検索",
+  "crawler_text": "",
+  "about_raw_text": "このサイトについて データの出典とライセンス 悪知恵は次のデータとサービスを使っています。各サービスの条件（ライセンス・利用規約）に沿って使っており、ショップの在庫や価格は許可を得たお店のものだけを載せています。 プライバシー 価格と情報について ファンコンテンツ・ポリシー 悪知恵 (Warujie) is unofficial Fan Content permitted under the Fan Content Policy . Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. お問い合わせ ご意見・不具合・掲載の停止のご依頼は、こちらのアドレスへどうぞ： … お問い合わせフォームから送る <!-- the contact form"
+ },
+ "googlebot /?view=contact": {
+  "status": 200,
+  "bytes": 1978447,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=contact",
+  "title": "お問い合わせ | 悪知恵（warujie）",
+  "crawler_text": ""
+ },
+ "googlebot /?card=b68be6a7-0515-42e0-abe9-b3f14b118c19": {
+  "status": 200,
+  "bytes": 1979509,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?card=b68be6a7-0515-42e0-abe9-b3f14b118c19",
+  "title": "稲妻（Lightning Bolt） — MTGカードの効果・価格 | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-card\" data-crawler> 稲妻 Lightning Bolt マナ・コスト：{R} インスタント １つを対象とする。稲妻はそれに３点のダメージを与える。 Instant Lightning Bolt deals 3 damage to any target. 使用できるフォーマット：モダン・レガシー・ヴィンテージ・パウパー・統率者戦 収録セット： 2X2 、 GN3 、 CLU 、 SLP 、 FCA 、 PF25 、 TLE 、 PW26 、 MSC 、 SLZ 、 FDC 、 SLC マジック：ザ・ギャザリング（MTG）のカード。各版の価格（円換算）と販売店は、このページで見られます。"
+ },
+ "googlebot /?card=b0faa7f2-b547-42c4-a810-839da50dadfe": {
+  "status": 200,
+  "bytes": 1979280,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?card=b0faa7f2-b547-42c4-a810-839da50dadfe",
+  "title": "Black Lotus — MTGカードの効果・価格 | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-card\" data-crawler> Black Lotus マナ・コスト：{0} {T}, このアーティファクトを生け贄に捧げる：好きな色１色のマナ３点を加える。（非公式訳） Artifact {T}, Sacrifice this artifact: Add three mana of any one color. 使用できるフォーマット：ヴィンテージ 収録セット： LEA 、 LEB 、 2ED マジック：ザ・ギャザリング（MTG）のカード。各版の価格（円換算）と販売店は、このページで見られます。"
+ },
+ "googlebot /?card=32ad175b-6b17-426c-b03d-1de732e1876e": {
+  "status": 200,
+  "bytes": 1979623,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?card=32ad175b-6b17-426c-b03d-1de732e1876e",
+  "title": "黙示録、シェオルドレッド（Sheoldred, the Apocalypse） — MTGカードの効果・価格 | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-card\" data-crawler> 黙示録、シェオルドレッド Sheoldred, the Apocalypse マナ・コスト：{2}{B}{B} 伝説のクリーチャー — ファイレクシアン・法務官 接死 あなたがカード１枚を引くたび、あなたは２点のライフを得る。 対戦相手１人がカード１枚を引くたび、そのプレイヤーは２点のライフを失う。 Legendary Creature — Phyrexian Praetor Deathtouch Whenever you draw a card, you gain 2 life. Whenever an opponent draws a card, they lose 2 life. 使用できるフォーマット：パイオニア・モダン・レガシー・ヴィンテージ・統率者戦 収録セット： DMU 、 PDMU 、 SDS マジック：ザ・ギャザリング（MTG）のカード。各版の価格（円換算）と販売店は、このページで見られます。"
+ },
+ "googlebot /?set=mh3": {
+  "status": 200,
+  "bytes": 2008024,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?set=mh3",
+  "title": "Modern Horizons 3（MH3）のカード一覧 — MTG | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-list\"> 込み入った盗用 （Abstruse Appropriation） 呪われた匪賊 （Accursed Marauder） 空からの援軍 （Aerie Auxiliary） 霊気紛争 （Aether Revolt） 霊気の撃ち込み （Aether Spike） アジャニ、神祖を倒す （Ajani Fells the Godsire） ナカティルの最下層民、アジャニ // ナカティルの報復者、アジャニ （Ajani, Nacatl Pariah // Ajani, Nacatl Avenger） 色めき立つ猛竜 （Amped Raptor） 両生類の豪雨 （Amphibian Downpour） 遺跡の天使 （Angel of the Ruins） 苛立つアルティサウルス （Annoyed Altisaur） 電結のコンドル （Arcbound Condor） 革新のアーチ道 （Archway of Innovation） 栄光の闘技場 （Arena of Glory） 銀の高座 （Argent Dais） 飛空隊長、アーナ・ケネルッド （Arna Kennerüd, Skycaptain） 炎の踊り手、アシュリング （Ashling, Flame Dancer） 蛮族のリング （Barbarian Ring） 日を浴びる繁殖鱗 （Basking Broodscale） 特製の闘車 （Bespoke Battlewagon） 出産の儀 （Birthing Ritual） 血に染まりし洞察 // 血溜まりの低湿地 （Bloodsoaked Insight // Sanguine Morass） 血染めのぬかるみ （Bloodstained Mire） ボガートの獲物さらい // ボガートの沼地 （Boggart Trawler // Boggart Bog） 豊潤地帯 （Bountiful Landscape） 脈打つ知識 （Brainsurge） 枝分かれの進化 （Branching Evolution） 創造の破壊者 （Breaker of Creation） 絶息 （Breathe Your Last） エーテリウム造物師、ブレイヤ （Breya, Etherium Shaper） 橋仕掛けの戦い // 絡み架かりの橋仕掛け （Bridgeworks Battle // Tanglespan Bridgeworks） 生き埋め （Buried Alive） セファリッドの円形競技場 （Cephalid Coliseum） 慈悲深い取り立て （Charitable Levy） 黄泉帰る悪夢 （Chthonian Nightmare） 集団的防衛 （Collective Resistance） 巨大な戦慄面 （Colossal Dreadmask） 電達ゴブリン （Conduit Goblin） 記憶への放逐 （Consign to Memory） 激しい腐敗 （Consuming Corruption） 汚染地帯 （Contaminated Landscape） 模倣鬼 （Copycrook） 堕落した多相の戦士 （Corrupted Shapeshifter） 忌まわしきカニ （Crabomination） 頭蓋槌 （Cranial Ram） 呪われた鏡 （Cursed Mirror） 呪われたウォンバット （Cursed Wombat） サイクロプスの超伝導師 （Cyclops Superconductor） 欺罔地帯 （Deceptive Landscape） 正義の命令 （Decree of Justice） ひどい出来 （Deem Inferior） 綿密な分析 （Deep Analysis） 深海を穢すもの （Depth Defiler） さびれた寺院 （Deserted Temple） 探偵のフェニックス （Detective's Phoenix） 運命を貪るもの （Devourer of Destiny） フレイアリーズの信奉者 // フレイアリーズの庭 （Disciple of Freyalise // Garden of Freyalise） 攪乱のフルート （Disruptor Flute） 著名な妖術師 （Distinguished Conjurer） 犬の陰影 （Dog Umbra） 戦慄車 （Dreadmobile） 夢呑みの吸血鬼 （Dreamdrinker Vampire） 夢潮の鯨 （Dreamtide Whale） ドロス爪 （Drossclaw） 真実を溺れさせるもの // 水没したジャングル （Drowner of Truth // Drowned Jungle） 溺墓潜み （Drownyard Lurker） 永遠のこだま （Echoes of Eternity） コーヴェクダル、エラダムリー （Eladamri, Korvecdal） エルドラージの戦線破り （Eldrazi Linebreaker） エルドラージの荒廃者 （Eldrazi Ravager） エルドラージの再利用者 （Eldrazi Repurposer） エレクトロゾア （Electrozoa） エメラルドの大メダル （Emerald Medallion） 魂火の使者 （Emissary of Soulfire） 骨の皇帝 （Emperor of Bones） エムラクールの伝達者 （Emrakul's Messenger） 再誕世界、エムラクール （Emrakul, the World Anew） 先祖の特使 （Envoy of the Ancestors） 本質の聖遺 （Essence Reliquary） エストリッドの祈祷 （Estrid's Invocation） 刻まれたスリス （Etched Slith） エーテリウムのプテラマンダー （Etherium Pteramander） 腸抜きの洞察 （Eviscerator's Insight） 進化の証人 （Evolution Witness） 広がる軟泥 （Expanding Ooze） 卑しき者の排斥 （Expel the Unworthy） 忠実な番犬 （Faithful Watchdog） ロナスの狂信者 （Fanatic of Rhonas） 牙持つ炎 （Fanged Flames） カロニアの牙 （Fangs of Kalonia） 不敬者破り // 致命的なぬかるみ （Fell the Profane // Fell Mire） 悪臭のガルガンチュア （Fetid Gargantua） 耕作の閃光 （Flare of Cultivation） 拒絶の閃光 （Flare of Denial） 重複の閃光 （Flare of Duplication） 堅忍の閃光 （Flare of Fortitude） 悪意の閃光 （Flare of Malice） 巣立つドラゴン （Fledgling Dragon） 溢れかえる岸辺 （Flooded Strand） 狼狽の嵐 （"
+ },
+ "googlebot /?view=sets": {
+  "status": 200,
+  "bytes": 2046811,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=sets",
+  "title": "悪知恵（warujie）— 効果テキストで探せるMTGカード検索",
+  "crawler_text": "class=\"crawler-list\"> Darkhold Destiny Commander MDC 2027-04 Marvel: Darkhold Destiny MDD 2027-04 Nauctis: The Sunken Realm Commander NAC 2027-02 Nauctis: The Sunken Realm NAU 2027-02 MagicFest 2027 PF27 2027-01 Wizards Play Network 2027 PW27 2027-01 Prismatic Pride PUNK 2026-11 Stardates SDS 2026-11 Star Trek Commander TRC 2026-11 スター・トレック （Star Trek） TRK 2026-11 Mystery Booster Commander Edition MBC 2026-10 リアリティ・フラクチャー （Reality Fracture） FRA 2026-10 Reality Fracture Commander FRC 2026-10 Reality Fracture Promos PFRA 2026-10 The Zeta Set SLZ 2026-09 ホビット （The Hobbit） HOB 2026-08 The Hobbit Eternal HOC 2026-08 Marvel Super Heroes Commander MSC 2026-06 マーベル スーパー・ヒーローズ （Marvel Super Heroes） MSH 2026-06 Secrets of Strixhaven Promos PSOS 2026-04 Secrets of Strixhaven Mystical Archive SOA 2026-04 Secrets of Strixhaven Commander SOC 2026-04 ストリクスヘイヴンの秘密 （Secrets of Strixhaven） SOS 2026-04 Teenage Mutant Ninja Turtles Source Material PZA 2026-03 Teenage Mutant Ninja Turtles Eternal TMC 2026-03 ミュータント タートルズ （Teenage Mutant Ninja Turtles） TMT 2026-03 Year of the Horse 2026 PL26 2026-02 Lorwyn Eclipsed Commander ECC 2026-01 ローウィンの昏明 （Lorwyn Eclipsed） ECL 2026-01 Lorwyn Eclipsed Promos PECL 2026-01 MagicFest 2026 PF26 2026-01 Wizards Play Network 2026 PW26 2026-01 Avatar: The Last Airbender Promos PTLA 2025-11 アバター 伝説の少年アン （Avatar: The Last Airbender） TLA 2025-11 Avatar: The Last Airbender Eternal TLE 2025-11 Marvel Legends Series Inserts LMAR 2025-09 Marvel Universe MAR 2025-09 Marvel's Spider-Man Promos PSPM 2025-09 Marvel's Spider-Man Eternal SPE 2025-09 マーベル スパイダーマン （Marvel's Spider-Man） SPM 2025-09 2023 Heroes of the Realm PH23 2025-08 Edge of Eternities Commander EOC 2025-08 久遠の終端 （Edge of Eternities） EOE 2025-08 Edge of Eternities: Stellar Sights EOS 2025-08 The Big Score Promos PBIG 2025-08 Edge of Eternities Promos PEOE 2025-08 Final Fantasy: Through the Ages FCA 2025-06 Final Fantasy Commander FIC 2025-06 FINAL FANTASY （Final Fantasy） FIN 2025-06 Final Fantasy Promos PFIN 2025-06 FIN Standard Showdown PSS5 2025-06 Final Fantasy Regional Promos RFIN 2025-06 Tarkir: Dragonstorm Promos PTDM 2025-04 Tarkir: Dragonstorm Commander TDC 2025-04 タルキール：龍嵐録 （Tarkir: Dragonstorm） TDM 2025-04 Love Your LGS 2025 PLG25 2025-03 霊気走破 （Aetherdrift） DFT 2025-02 Aetherdrift Commander DRC 2025-02 Aetherdrift Promos PDFT 2025-02 Year of the Snake 2025 PL25 2025-02 Japan Standard Cup PJSC 2025-02 イニストラード・リマスター （Innistrad Remastered） INR 2025-01 Spotlight Series PSPL 2025-01 MagicFest 2025 PF25 2025-01 Wizards Play Network 2025 PW25 2025-01 Foundations Commander FDC 2024-11 ファウンデーションズ （Foundations） FDN 2024-11 Foundations Jumpstart J25 2024-11 Foundations Promos PFDN 2024-11 Tales of Middle-earth Deluxe Commander Kit PLTC 2024-10 Duskmourn: House of Horror Commander DSC 2024-09 ダスクモーン：戦慄の館 （Duskmourn: House of Horror） DSK 2024-09 Duskmourn: House of Horror Promos PDSK 2024-09 Love Your LGS 2024 PLG24 2024-08 ブルームバロウ （Bloomburrow） BLB 2024-08 Bloomburrow Commander BLC 20"
+ },
+ "googlebot /?view=meta": {
+  "status": 200,
+  "bytes": 2033067,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=meta",
+  "title": "MTGメタゲーム — スタンダードのデッキの使用率・勝率 | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-table\"> デッキ 使用率 デッキ数 勝率 Mono Green Landfall 9.4% 310 53.1% Jund Sacrifice 8.9% 293 56.1% Dimir Midrange 8.6% 285 53.7% Reanimator 6.4% 213 49.2% Izzet Spellementals 5.9% 195 45.2% Azorius Control 5.4% 180 47.4% Lifegain 5.0% 167 50.5% 4c Control 4.8% 160 52.1% Azorius Momo 3.7% 122 54.6% Dimir Control 3.2% 105 48.2% Boros Dwarves 2.9% 95 49.2% Boros Dragons 2.6% 85 50.8% Selesnya Aggro 2.5% 81 55.0% Izzet Control 2.2% 73 46.9% Selesnya Landfall 2.1% 70 46.1% Boros Momo 2.1% 68 51.0% Izzet Aggro 2.0% 66 54.6% Jeskai Artifacts 1.7% 57 57.6% Mono Black Aggro 1.5% 51 41.5% Azorius Artifacts 1.4% 46 50.2% Dimir Excruciator 1.0% 34 44.6% Golgari Midrange 1.0% 33 48.3% Rakdos Lizards 1.0% 32 46.2% Mono Red Aggro 0.8% 26 22.9% Selesnya Midrange 0.6% 20 Dimir Elementals 0.6% 19 57.1% Jeskai Control 0.5% 17 36.6% Mardu Discard 0.5% 17 42.2% Boros Aggro 0.5% 15 45.8% Dimir Oculus 0.4% 12 46.7% Izzet Looting 0.3% 11 Rakdos Discard 0.3% 10 36.7% Sultai Control 0.3% 10 35.5% Temur Temur Battlecrier 0.3% 10 51.5% Bant Airbending Combo 0.3% 9 54.5% Esper Self Bounce 0.3% 9 Temur Omniscience 0.3% 9 51.2% Azorius Aggro 0.2% 7 Grixis Control 0.2% 7 Gruul Aggro 0.2% 7 54.5% Jeskai Momo 0.2% 7 54.2% Simic Landfall 0.2% 7 31.8% Dimir Omniscience 0.2% 6 32.1% Mardu Aggro 0.2% 6 Simic Omniscience 0.2% 6 35.0% Bant Omniscience 0.1% 5 Gruul Delirium 0.1% 5 Gruul Midrange 0.1% 5 44.0% Jeskai Lessons 0.1% 5 Jeskai Manufacturing 0.1% 5 Rakdos Aggro 0.1% 5 Grixis Looting 0.1% 4 Izzet Dwarves 0.1% 4 38.1% Rakdos Midrange 0.1% 4 Sultai Midrange 0.1% 4 Temur Landfall 0.1% 4 Allies 0.1% 3 Boros Control 0.1% 3 Esper Control 0.1% 3 Izzet Lessons 0.1% 3 Jeskai Convoke 0.1% 3 Jund Delirium 0.1% 3 Temur Elementals 0.1% 3 5 Color Control 0.1% 2 Boros Manufacturing 0.1% 2 Esper Oculus 0.1% 2 Golgari Control 0.1% 2 Grixis Elementals 0.1% 2 Gruul Landfall 0.1% 2 Izzet Prowess 0.1% 2 Jund Midrange 0.1% 2 Mardu Sacrifice 0.1% 2 Rakdos Monument 0.1% 2 Sultai Elementals 0.1% 2 56.5% WUBR Control 0.1% 2 パイオニアのメタゲーム（直近30日） MTGの大会結果（26大会・737デッキ）から集計した、デッキごとの使用率と勝率。 デッキ 使用率 デッキ数 勝率 Golgari Midrange 15.5% 114 49.5% Izzet Creativity 5.6% 41 46.4% Simic Scapeshift 4.8% 35 64.7% Selesnya Stompy 4.5% 33 Izzet Cauldron 4.3% 32 48.9% Izzet Spellementals 4.3% 32 45.5% Izzet Prowess 4.1% 30 Mono Green Devotion 4.1% 30 48.3% Azorius Control 3.7% 27 Jund Sacrifice 3.4% 25 48.3% Temur Lessons 3.3% 24 62.9% Abzan Greasefang 3.1% 23 46.2% Mono Red Aggro 3.0% 22 Boros Aggro 2.7% 20 Selesnya Company 2.7% 20 Jeskai Lessons 2.3% 17 61.1% Phoenix 2.2% 16 Dimir Midrange 1.8% 13 Mono Black Midrange 1.8% 13 Mono White Humans 1.8% 13 Rakdos Aggro 1.5% 11 Orzhov Midrange 1.4% 10 Dimir Ninjas 1.2% 9 Boros Hammer Time 1.1% 8 Rakdos Midrange 0.8% 6 Izzet Lessons 0.7% 5 Lotus Strings 0.7% 5 Mono Green Stompy 0.7% 5 Dimir Self Bounce 0.5% 4 Mono White Hammer Time 0.5% 4 Spirits 0.5% 4 Boros Convoke 0.4% 3 Golgari Stompy 0.4% 3 Grixis Midrange 0.4% 3 Izzet Aggro 0.4% 3 Izzet Control 0.4% 3 Azorius Flash 0.3% 2 "
+ },
+ "googlebot /?view=meta&format=modern": {
+  "status": 200,
+  "bytes": 1989466,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=meta&format=modern",
+  "title": "MTGメタゲーム — モダンのデッキの使用率・勝率 | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-table\"> デッキ 使用率 デッキ数 勝率 Broodscale 10.6% 234 56.4% Rakdos Midrange 8.8% 195 46.7% Azorius Control 6.6% 146 60.8% Boros Energy 6.6% 145 46.2% Prowess 6.3% 138 41.6% Amulet Titan 5.9% 131 60.0% Affinity 5.2% 115 50.0% Tron 4.0% 88 56.0% Ruby Storm 3.9% 85 45.8% Living End 3.2% 70 46.6% Goryo Reanimator 2.5% 55 44.1% Jeskai Energy 2.5% 55 59.4% Dimir Frog 2.3% 50 57.8% Neobrand 2.1% 47 43.8% Domain Zoo 1.9% 43 46.2% Esper Blink 1.8% 39 38.2% Samwise 1.6% 35 51.3% Black Eldrazi 1.5% 34 Grixis Reanimator 1.5% 33 61.9% Blue Belcher 1.0% 23 Grixis Affinity 1.0% 23 60.0% Esper Reanimator 0.9% 20 Izzet Cutter 0.9% 20 Devoted Combo 0.8% 18 41.7% Esper Midrange 0.8% 17 57.8% Rakdos Graveyard 0.8% 17 5 Color Creativity 0.6% 14 51.7% Jeskai Blink 0.6% 14 69.2% Necrodominance 0.6% 14 Hardened Scales 0.6% 13 Azorius Blink 0.5% 12 56.0% Cosmo Fling 0.5% 11 Murktide 0.5% 11 Ramp Eldrazi 0.5% 11 Selesnya Ritual 0.5% 11 Boros Ponza 0.5% 10 Burn 0.5% 10 Golgari Graveyard 0.5% 10 Hollow One 0.5% 10 Saheeli Combo 0.4% 9 Lantern 0.4% 8 Simic Ritual 0.4% 8 52.2% Dimir Control 0.3% 6 Jund Midrange 0.3% 6 Mono White Scam 0.3% 6 Song Of Creation 0.3% 6 Gruul Titan 0.2% 5 Omnath Ritual 0.2% 5 Breach Eldrazi 0.2% 4 Grixis Frog 0.2% 4 Grixis Wizards 0.2% 4 Gruul Aggro 0.2% 4 Izzet Wizards 0.2% 4 Mono Blue Loki 0.2% 4 Mono Green Ouroboroid 0.2% 4 Rakdos Aggro 0.2% 4 Titan Shift 0.2% 4 Yawgmoth 0.2% 4 Aggro Eldrazi 0.1% 3 Boros Belcher 0.1% 3 Eldrazi 0.1% 3 Grixis Scam 0.1% 3 Izzet Control 0.1% 3 Mono Red Aggro 0.1% 3 Phoenix 0.1% 3 5 Color Aggro 0.1% 2 Boros Aggro 0.1% 2 Dimir Reanimator 0.1% 2 Esper Frog 0.1% 2 Golgari Midrange 0.1% 2 Hammer Time 0.1% 2 Infect 0.1% 2 Kethis Combo 0.1% 2 Kiki Chord 0.1% 2 Mardu Midrange 0.1% 2 Mill 0.1% 2 Mono Red Ponza 0.1% 2 Mono White Energy 0.1% 2 Rakdos Shadow 0.1% 2 Soultrader Combo 0.1% 2"
+ },
+ "googlebot /?view=events": {
+  "status": 200,
+  "bytes": 2008682,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=events",
+  "title": "大会カレンダー — MTGの店舗大会を探す | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-events\" data-crawler> 関東のMTG大会（これから30日・200件） 12月7日（月） 00:00 【推奨日】スタンダード・パイオニア・レガシー （吉祥寺店・東京都 武蔵野市） 00:00 【推奨日】月曜日は「モダン」と「レガシー」と「ミドルスクール」！ （秋葉原店・東京都 千代田区） 00:00 【キャンペーン】横浜店7周年記念プロモパック大配布キャンペーン （横浜店・神奈川県 横浜市） 11:00 構築各種平日朝の無料イベント[3回戦][無料] （トーナメントセンター東京・東京都 新宿区） 12:00 マジックリーグ （宇都宮店・栃木県 宇都宮市） 12:00 マジック・プレゼンツ：果敢に挑め （宇都宮店・栃木県 宇都宮市） 14:00 『マジック・プレゼンツ：果敢に挑め』 （高崎店・群馬県 高崎市） 14:00 マジック・リーグ （高崎店・群馬県 高崎市） 14:00 [常設]構築各種フォーマット[3回戦] （トーナメントセンター東京・東京都 新宿区） 15:00 Magic Academy：デッキ構築【初心者体験会】 （高崎店・群馬県 高崎市） 15:00 Magic Academy：マジックの遊び方【初心者体験会】 （高崎店・群馬県 高崎市） 15:00 【ブラケット2 基準】[15時]コマンダー交流会：甘口 [75分][2回戦] （大宮店・埼玉県 さいたま市） 15:00 マジックリーグ in 晴れる屋大宮店！ （大宮店・埼玉県 さいたま市） 15:00 Magic Academy：マジックの遊び方【初心者体験会】 （千葉店・千葉県 千葉市） 15:00 【常設】マジックリーグin千葉 （千葉店・千葉県 千葉市） 15:00 [カジュアルイベント]カオスシールド交流会 in 吉祥寺 （吉祥寺店・東京都 武蔵野市） 15:00 『マジック・プレゼンツ：果敢に挑め』 （吉祥寺店・東京都 武蔵野市） 15:00 カジュアルマジック！【スタンダード交流会】（15:00～22:00まで開催） （吉祥寺店・東京都 武蔵野市） 15:00 マジック・リーグ （吉祥寺店・東京都 武蔵野市） 15:00 『マジック・プレゼンツ：果敢に挑め』 （渋谷店・東京都 渋谷区） 15:00 マジック・リーグ （渋谷店・東京都 渋谷区） 15:00 『マジック・プレゼンツ：果敢に挑め』 （町田店・東京都 町田市） 15:00 マジック・リーグ （町田店・東京都 町田市） 15:00 「マジック・プレゼンツ：果敢に挑め」 （川崎店・神奈川県 川崎市） 15:00 マジックリーグ （横浜店・神奈川県 横浜市） 15:00 マジック・プレゼンツ：果敢に挑め （横浜店・神奈川県 横浜市） 16:00 マジック・アカデミー：デッキ構築【初心者体験会】 （渋谷店・東京都 渋谷区） 16:00 マジック・アカデミー：マジックの遊び方【初心者体験会】 （渋谷店・東京都 渋谷区） 16:00 Magic Academy：マジックの遊び方【初心者体験会】 （川崎店・神奈川県 川崎市） 16:00 マジック・アカデミー：デッキ構築【初心者体験会】 （川崎店・神奈川県 川崎市） 16:00 マジック・アカデミー：デッキ構築【初心者体験会】 （横浜店・神奈川県 横浜市） 17:00 マジック・アカデミー：デッキ構築【初心者体験会】 （宇都宮店・栃木県 宇都宮市） 17:00 マジック・アカデミー：デッキ構築【初心者体験会】 （大宮店・埼玉県 さいたま市） 17:00 [常設]構築各種フォーマット[3回戦] （トーナメントセンター東京・東京都 新宿区） 17:00 【ブラケット4】 夕方の部 コマンダー交流会：辛口《70分2回戦》 （吉祥寺店・東京都 武蔵野市） 17:00 【ルール0あり：ブラケット2 】夕方の部 コマンダー交流会：甘口《70分2回戦》 （吉祥寺店・東京都 武蔵野市） 17:00 コマンダー交流会：甘口(ブラケット2基準)17時の部[2回戦] （秋葉原店・東京都 千代田区） 17:30 晴れ吉さくっとデイリー（スタンダード・パイオニア・モダン・レガシー）【2回戦】 （吉祥寺店・東京都 武蔵野市） 18:00 【1回戦固定】刹那の戦い 18時の部【BO3】 （水戸店・茨城県 水戸市） 18:00 【毎週日・月曜日開催】Magic Academy：デッキ構築【初心者体験会】 （吉祥寺店・東京都 武蔵野市） 18:00 【ブラケット2推奨】コマンダー交流会：甘口 第1陣 （渋谷店・東京都 渋谷区） 18:00 【ブラケット3推奨】平日渋谷コマンダー 第1陣 18時 （渋谷店・東京都 渋谷区） 18:00 【ブラケット4推奨】コマンダー交流会:辛口 第1陣 （渋谷店・東京都 渋谷区） 18:00 『盛り上げハッピー！』コマンダー集会ー18時の部(特殊ルール) （町田店・東京都 町田市） 18:00 【1回戦固定】刹那の戦い 18時の部【BO3】 （町田店・東京都 町田市） 18:00 【1回戦固定】刹那の戦い ミドルスクール【BO3】 （秋葉原店・東京都 千代田区） 18:00 【1回戦固定】刹那の戦い モダン【BO3】 （秋葉原店・東京都 千代田区） 18:00 【1回戦固定】刹那の戦い レガシー【BO3】 （秋葉原店・東京都 千代田区） 18:00 【ビギナー向け】平日スタンダード練習会［BO3］［2回戦］ （川崎店・神奈川県 川崎市） 18:00 川崎さくっとデイリー！（パイオニア・モダン・レガシー） （川崎店・神奈川県 川崎市） 18:30 【1回戦】刹那の戦い【BO3】 （大宮店・埼玉県 さいたま市） 18:30 【1回戦固定】刹那の戦い【BO3】 （千葉店・千葉県 千葉市） 18:30 千葉店コマンダー集会[1回戦][60分] （千葉店・千葉県 千葉市） 18:30 Magic Academy：マジックの遊び方【初心者体験会】 （トーナメントセンター東京・東京都 新宿区） 18:30 マジック・アカデミー：デッキ構築【初心者体験会】 （トーナメントセンター東京・東京都 新宿区） 18:30 【1回戦固定】刹那の戦い (スタンダード・パイオニア・モダン・レガシー)【BO3】 （吉祥寺店・東京都 武蔵野市） 18:30 マジック・プレゼンツ：果敢に挑め （秋葉原店・東京都 千代田区） 18:30 マジック・リーグ【12月プロモ《平地》＆《宝物トークン》】 （秋葉原店・東京都 千代田区） 18:30 コマンダー交流会：甘口(ブラケット2基準) （横浜店・神奈川県 横浜市） 18:30 コマンダー集会【夕方の部】[ブラケット3推奨] （横浜店・神奈川県 横浜市） 19:00 スタンダード・クロニクル[3回戦] （水戸店・茨城県 水戸市） 19:00 平日デイリーイベント 19時の部 【スタンダード・レガシー推奨日】[3回戦] （水戸店・茨城県 水戸市） 19:00 ガチコマ！情け無用コマンダー[2ラウンド] （宇都宮店・栃木県 宇都宮市） 19:00 平日デイリー[3回"
+ },
+ "googlebot /?view=prices": {
+  "status": 200,
+  "bytes": 1984832,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=prices",
+  "title": "価格の動き — MTGカードの値上がり・値下がり | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-movers\" data-crawler> 値上がりしたMTGのカード（米国・直近7日、2026-12-06まで） Darklight Phoenix （Reality Fracture Promos）$4.09 → $16.66（+307%） Xanathar, Guild Kingpin （Adventures in the Forgotten Realms Promos）$7.50 → $30.39（+305%） Kiora, Sovereign of the Deep （March of the Machine: The Aftermath）$3.19 → $8.45（+165%） Unholy Strength （Seventh Edition）$2.91 → $7.70（+165%） Elvish Lyrist （Seventh Edition）$4.27 → $10.60（+148%） Liliana, Dreadhorde General （Foundations Promos）$9.06 → $18.80（+108%） Lava Axe （Seventh Edition）$2.79 → $5.62（+101%） Icy Manipulator （Limited Edition Alpha）$745.47 → $1492.65（+100%） Turbulent Shore （Reality Fracture Commander）$2.44 → $4.76（+95%） Cockatrice （Unlimited Edition）$16.92 → $32.01（+89%） Command Chair （Star Trek Commander）$2.95 → $5.45（+85%） Basalt Monolith （Limited Edition Alpha）$165.00 → $300.00（+82%） Exemplar of Light （Foundations Commander）$3.27 → $5.73（+75%） Scute Swarm （Star Trek Commander）$2.44 → $4.23（+73%） Uthden Troll （Limited Edition Alpha）$46.80 → $79.65（+70%） Warp Speed （Star Trek）$2.58 → $4.37（+69%） Nanogene Conversion （Doctor Who）$32.77 → $53.47（+63%） Storm King's Thunder （Battle for Baldur's Gate Promos）$4.10 → $6.69（+63%） Biorhythm （Secret Lair Countdown）$7.30 → $11.83（+62%） The Keeper of Four Scythes （Unknown Event）$24.99 → $39.99（+60%） An Offer You Can't Refuse （The Zeta Set）$2.43 → $3.88（+60%） Quark's Bar （Star Trek）$2.38 → $3.78（+59%） Trostani, Selesnya's Voice （Commander 2019）$3.41 → $5.37（+58%） Runic Armasaur （Core Set 2019）$2.23 → $3.51（+57%） Gallifrey Falls // No More （Doctor Who）$7.86 → $12.36（+57%） Plains （Arena League 2005）$2.54 → $3.99（+57%） Storm Crow （Seventh Edition）$16.44 → $25.75（+57%） Huatli, Radiant Champion （Rivals of Ixalan Promos）$6.09 → $9.51（+56%） Captain Janeway, Endgame （Star Trek Commander）$6.06 → $9.30（+54%） Jeweled Lotus （Commander Legends）$39.92 → $60.91（+53%） Cultivator Colossus （Innistrad: Crimson Vow Promos）$6.88 → $10.37（+51%） Goblin Gardener （Seventh Edition）$8.03 → $12.00（+49%） Renewing Touch （Portal Second Age）$2.45 → $3.65（+49%） Twilight Diviner （Lorwyn Eclipsed）$2.05 → $3.05（+49%） Doctor Octopus, Master Planner （Marvel's Spider-Man）$2.17 → $3.20（+48%） Brass's Bounty （Rivals of Ixalan Promos）$4.56 → $6.70（+47%） Mother of Runes （Friday Night Magic 2004）$30.66 → $44.99（+47%） The Tarrasque （Adventures in the Forgotten Realms Promos）$54.94 → $79.99（+46%） Khan, Vengeful Heart （Star Trek）$3.53 → $5.13（+45%） Eerie Interlude （The Zeta Set）$4.52 → $6.56（+45%） Purelace （Unlimited Edition）$5.52 → $8.00（+45%） Fateful Discovery （The Hobbit）$3.90 → $5.64（+45%） Larceny （Eighth Edition）$3.95 → $5.66（+43%） Godless Shrine （Star Trek）$47.02 → $67.17（+43%） Beluna Grandsquall // Seek Thrills （Wilds of Eldraine Promos）$3.50 → $4.99（+43%） Wizards of Thay （Battle for Baldur's Gate Promos）$4.10 → $5.84（+42%） Data, Professor of Humanities （Star Trek Commander）$4.04 → $5.75（+42%） Cephalid Facetaker （New Capenna Commander Promos）$26.51 → $37.64（+42%） Sigil of Sleep （Urza's Destiny）$6.72 → $9.52（+42"
+ },
+ "googlebot /?view=finder": {
+  "status": 200,
+  "bytes": 1978535,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=finder",
+  "title": "悪知恵（warujie）— 効果テキストで探せるMTGカード検索",
+  "crawler_text": ""
+ },
+ "googlebot /ads.txt": {
+  "status": 200,
+  "bytes": 59,
+  "xrobots": null,
+  "canonical": null,
+  "title": null,
+  "crawler_text": "",
+  "body": "google.com, pub-8881671674219544, DIRECT, f08c47fec0942fa0\n"
+ },
+ "googlebot /robots.txt": {
+  "status": 200,
+  "bytes": 107,
+  "xrobots": null,
+  "canonical": null,
+  "title": null,
+  "crawler_text": "",
+  "body": "User-agent: *\nDisallow: /data/\nDisallow: /seo/\nDisallow: /contact\n\nSitemap: https://warujie.jp/sitemap.xml\n"
+ },
+ "mediapartners /": {
+  "status": 200,
+  "bytes": 1978523,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/",
+  "title": "悪知恵（warujie）— 効果テキストで探せるMTGカード検索",
+  "crawler_text": "",
+  "about_raw_text": "このサイトについて データの出典とライセンス 悪知恵は次のデータとサービスを使っています。各サービスの条件（ライセンス・利用規約）に沿って使っており、ショップの在庫や価格は許可を得たお店のものだけを載せています。 プライバシー 価格と情報について ファンコンテンツ・ポリシー 悪知恵 (Warujie) is unofficial Fan Content permitted under the Fan Content Policy . Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. お問い合わせ ご意見・不具合・掲載の停止のご依頼は、こちらのアドレスへどうぞ： … お問い合わせフォームから送る <!-- the contact form"
+ },
+ "mediapartners /?view=about": {
+  "status": 200,
+  "bytes": 1978535,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=about",
+  "title": "悪知恵（warujie）— 効果テキストで探せるMTGカード検索",
+  "crawler_text": "",
+  "about_raw_text": "このサイトについて データの出典とライセンス 悪知恵は次のデータとサービスを使っています。各サービスの条件（ライセンス・利用規約）に沿って使っており、ショップの在庫や価格は許可を得たお店のものだけを載せています。 プライバシー 価格と情報について ファンコンテンツ・ポリシー 悪知恵 (Warujie) is unofficial Fan Content permitted under the Fan Content Policy . Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. お問い合わせ ご意見・不具合・掲載の停止のご依頼は、こちらのアドレスへどうぞ： … お問い合わせフォームから送る <!-- the contact form"
+ },
+ "mediapartners /?view=contact": {
+  "status": 200,
+  "bytes": 1978447,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=contact",
+  "title": "お問い合わせ | 悪知恵（warujie）",
+  "crawler_text": ""
+ },
+ "mediapartners /?card=b68be6a7-0515-42e0-abe9-b3f14b118c19": {
+  "status": 200,
+  "bytes": 1979509,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?card=b68be6a7-0515-42e0-abe9-b3f14b118c19",
+  "title": "稲妻（Lightning Bolt） — MTGカードの効果・価格 | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-card\" data-crawler> 稲妻 Lightning Bolt マナ・コスト：{R} インスタント １つを対象とする。稲妻はそれに３点のダメージを与える。 Instant Lightning Bolt deals 3 damage to any target. 使用できるフォーマット：モダン・レガシー・ヴィンテージ・パウパー・統率者戦 収録セット： 2X2 、 GN3 、 CLU 、 SLP 、 FCA 、 PF25 、 TLE 、 PW26 、 MSC 、 SLZ 、 FDC 、 SLC マジック：ザ・ギャザリング（MTG）のカード。各版の価格（円換算）と販売店は、このページで見られます。"
+ },
+ "mediapartners /?card=b0faa7f2-b547-42c4-a810-839da50dadfe": {
+  "status": 200,
+  "bytes": 1979280,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?card=b0faa7f2-b547-42c4-a810-839da50dadfe",
+  "title": "Black Lotus — MTGカードの効果・価格 | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-card\" data-crawler> Black Lotus マナ・コスト：{0} {T}, このアーティファクトを生け贄に捧げる：好きな色１色のマナ３点を加える。（非公式訳） Artifact {T}, Sacrifice this artifact: Add three mana of any one color. 使用できるフォーマット：ヴィンテージ 収録セット： LEA 、 LEB 、 2ED マジック：ザ・ギャザリング（MTG）のカード。各版の価格（円換算）と販売店は、このページで見られます。"
+ },
+ "mediapartners /?card=32ad175b-6b17-426c-b03d-1de732e1876e": {
+  "status": 200,
+  "bytes": 1979623,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?card=32ad175b-6b17-426c-b03d-1de732e1876e",
+  "title": "黙示録、シェオルドレッド（Sheoldred, the Apocalypse） — MTGカードの効果・価格 | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-card\" data-crawler> 黙示録、シェオルドレッド Sheoldred, the Apocalypse マナ・コスト：{2}{B}{B} 伝説のクリーチャー — ファイレクシアン・法務官 接死 あなたがカード１枚を引くたび、あなたは２点のライフを得る。 対戦相手１人がカード１枚を引くたび、そのプレイヤーは２点のライフを失う。 Legendary Creature — Phyrexian Praetor Deathtouch Whenever you draw a card, you gain 2 life. Whenever an opponent draws a card, they lose 2 life. 使用できるフォーマット：パイオニア・モダン・レガシー・ヴィンテージ・統率者戦 収録セット： DMU 、 PDMU 、 SDS マジック：ザ・ギャザリング（MTG）のカード。各版の価格（円換算）と販売店は、このページで見られます。"
+ },
+ "mediapartners /?set=mh3": {
+  "status": 200,
+  "bytes": 2008024,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?set=mh3",
+  "title": "Modern Horizons 3（MH3）のカード一覧 — MTG | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-list\"> 込み入った盗用 （Abstruse Appropriation） 呪われた匪賊 （Accursed Marauder） 空からの援軍 （Aerie Auxiliary） 霊気紛争 （Aether Revolt） 霊気の撃ち込み （Aether Spike） アジャニ、神祖を倒す （Ajani Fells the Godsire） ナカティルの最下層民、アジャニ // ナカティルの報復者、アジャニ （Ajani, Nacatl Pariah // Ajani, Nacatl Avenger） 色めき立つ猛竜 （Amped Raptor） 両生類の豪雨 （Amphibian Downpour） 遺跡の天使 （Angel of the Ruins） 苛立つアルティサウルス （Annoyed Altisaur） 電結のコンドル （Arcbound Condor） 革新のアーチ道 （Archway of Innovation） 栄光の闘技場 （Arena of Glory） 銀の高座 （Argent Dais） 飛空隊長、アーナ・ケネルッド （Arna Kennerüd, Skycaptain） 炎の踊り手、アシュリング （Ashling, Flame Dancer） 蛮族のリング （Barbarian Ring） 日を浴びる繁殖鱗 （Basking Broodscale） 特製の闘車 （Bespoke Battlewagon） 出産の儀 （Birthing Ritual） 血に染まりし洞察 // 血溜まりの低湿地 （Bloodsoaked Insight // Sanguine Morass） 血染めのぬかるみ （Bloodstained Mire） ボガートの獲物さらい // ボガートの沼地 （Boggart Trawler // Boggart Bog） 豊潤地帯 （Bountiful Landscape） 脈打つ知識 （Brainsurge） 枝分かれの進化 （Branching Evolution） 創造の破壊者 （Breaker of Creation） 絶息 （Breathe Your Last） エーテリウム造物師、ブレイヤ （Breya, Etherium Shaper） 橋仕掛けの戦い // 絡み架かりの橋仕掛け （Bridgeworks Battle // Tanglespan Bridgeworks） 生き埋め （Buried Alive） セファリッドの円形競技場 （Cephalid Coliseum） 慈悲深い取り立て （Charitable Levy） 黄泉帰る悪夢 （Chthonian Nightmare） 集団的防衛 （Collective Resistance） 巨大な戦慄面 （Colossal Dreadmask） 電達ゴブリン （Conduit Goblin） 記憶への放逐 （Consign to Memory） 激しい腐敗 （Consuming Corruption） 汚染地帯 （Contaminated Landscape） 模倣鬼 （Copycrook） 堕落した多相の戦士 （Corrupted Shapeshifter） 忌まわしきカニ （Crabomination） 頭蓋槌 （Cranial Ram） 呪われた鏡 （Cursed Mirror） 呪われたウォンバット （Cursed Wombat） サイクロプスの超伝導師 （Cyclops Superconductor） 欺罔地帯 （Deceptive Landscape） 正義の命令 （Decree of Justice） ひどい出来 （Deem Inferior） 綿密な分析 （Deep Analysis） 深海を穢すもの （Depth Defiler） さびれた寺院 （Deserted Temple） 探偵のフェニックス （Detective's Phoenix） 運命を貪るもの （Devourer of Destiny） フレイアリーズの信奉者 // フレイアリーズの庭 （Disciple of Freyalise // Garden of Freyalise） 攪乱のフルート （Disruptor Flute） 著名な妖術師 （Distinguished Conjurer） 犬の陰影 （Dog Umbra） 戦慄車 （Dreadmobile） 夢呑みの吸血鬼 （Dreamdrinker Vampire） 夢潮の鯨 （Dreamtide Whale） ドロス爪 （Drossclaw） 真実を溺れさせるもの // 水没したジャングル （Drowner of Truth // Drowned Jungle） 溺墓潜み （Drownyard Lurker） 永遠のこだま （Echoes of Eternity） コーヴェクダル、エラダムリー （Eladamri, Korvecdal） エルドラージの戦線破り （Eldrazi Linebreaker） エルドラージの荒廃者 （Eldrazi Ravager） エルドラージの再利用者 （Eldrazi Repurposer） エレクトロゾア （Electrozoa） エメラルドの大メダル （Emerald Medallion） 魂火の使者 （Emissary of Soulfire） 骨の皇帝 （Emperor of Bones） エムラクールの伝達者 （Emrakul's Messenger） 再誕世界、エムラクール （Emrakul, the World Anew） 先祖の特使 （Envoy of the Ancestors） 本質の聖遺 （Essence Reliquary） エストリッドの祈祷 （Estrid's Invocation） 刻まれたスリス （Etched Slith） エーテリウムのプテラマンダー （Etherium Pteramander） 腸抜きの洞察 （Eviscerator's Insight） 進化の証人 （Evolution Witness） 広がる軟泥 （Expanding Ooze） 卑しき者の排斥 （Expel the Unworthy） 忠実な番犬 （Faithful Watchdog） ロナスの狂信者 （Fanatic of Rhonas） 牙持つ炎 （Fanged Flames） カロニアの牙 （Fangs of Kalonia） 不敬者破り // 致命的なぬかるみ （Fell the Profane // Fell Mire） 悪臭のガルガンチュア （Fetid Gargantua） 耕作の閃光 （Flare of Cultivation） 拒絶の閃光 （Flare of Denial） 重複の閃光 （Flare of Duplication） 堅忍の閃光 （Flare of Fortitude） 悪意の閃光 （Flare of Malice） 巣立つドラゴン （Fledgling Dragon） 溢れかえる岸辺 （Flooded Strand） 狼狽の嵐 （"
+ },
+ "mediapartners /?view=sets": {
+  "status": 200,
+  "bytes": 2046811,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=sets",
+  "title": "悪知恵（warujie）— 効果テキストで探せるMTGカード検索",
+  "crawler_text": "class=\"crawler-list\"> Darkhold Destiny Commander MDC 2027-04 Marvel: Darkhold Destiny MDD 2027-04 Nauctis: The Sunken Realm Commander NAC 2027-02 Nauctis: The Sunken Realm NAU 2027-02 MagicFest 2027 PF27 2027-01 Wizards Play Network 2027 PW27 2027-01 Prismatic Pride PUNK 2026-11 Stardates SDS 2026-11 Star Trek Commander TRC 2026-11 スター・トレック （Star Trek） TRK 2026-11 Mystery Booster Commander Edition MBC 2026-10 リアリティ・フラクチャー （Reality Fracture） FRA 2026-10 Reality Fracture Commander FRC 2026-10 Reality Fracture Promos PFRA 2026-10 The Zeta Set SLZ 2026-09 ホビット （The Hobbit） HOB 2026-08 The Hobbit Eternal HOC 2026-08 Marvel Super Heroes Commander MSC 2026-06 マーベル スーパー・ヒーローズ （Marvel Super Heroes） MSH 2026-06 Secrets of Strixhaven Promos PSOS 2026-04 Secrets of Strixhaven Mystical Archive SOA 2026-04 Secrets of Strixhaven Commander SOC 2026-04 ストリクスヘイヴンの秘密 （Secrets of Strixhaven） SOS 2026-04 Teenage Mutant Ninja Turtles Source Material PZA 2026-03 Teenage Mutant Ninja Turtles Eternal TMC 2026-03 ミュータント タートルズ （Teenage Mutant Ninja Turtles） TMT 2026-03 Year of the Horse 2026 PL26 2026-02 Lorwyn Eclipsed Commander ECC 2026-01 ローウィンの昏明 （Lorwyn Eclipsed） ECL 2026-01 Lorwyn Eclipsed Promos PECL 2026-01 MagicFest 2026 PF26 2026-01 Wizards Play Network 2026 PW26 2026-01 Avatar: The Last Airbender Promos PTLA 2025-11 アバター 伝説の少年アン （Avatar: The Last Airbender） TLA 2025-11 Avatar: The Last Airbender Eternal TLE 2025-11 Marvel Legends Series Inserts LMAR 2025-09 Marvel Universe MAR 2025-09 Marvel's Spider-Man Promos PSPM 2025-09 Marvel's Spider-Man Eternal SPE 2025-09 マーベル スパイダーマン （Marvel's Spider-Man） SPM 2025-09 2023 Heroes of the Realm PH23 2025-08 Edge of Eternities Commander EOC 2025-08 久遠の終端 （Edge of Eternities） EOE 2025-08 Edge of Eternities: Stellar Sights EOS 2025-08 The Big Score Promos PBIG 2025-08 Edge of Eternities Promos PEOE 2025-08 Final Fantasy: Through the Ages FCA 2025-06 Final Fantasy Commander FIC 2025-06 FINAL FANTASY （Final Fantasy） FIN 2025-06 Final Fantasy Promos PFIN 2025-06 FIN Standard Showdown PSS5 2025-06 Final Fantasy Regional Promos RFIN 2025-06 Tarkir: Dragonstorm Promos PTDM 2025-04 Tarkir: Dragonstorm Commander TDC 2025-04 タルキール：龍嵐録 （Tarkir: Dragonstorm） TDM 2025-04 Love Your LGS 2025 PLG25 2025-03 霊気走破 （Aetherdrift） DFT 2025-02 Aetherdrift Commander DRC 2025-02 Aetherdrift Promos PDFT 2025-02 Year of the Snake 2025 PL25 2025-02 Japan Standard Cup PJSC 2025-02 イニストラード・リマスター （Innistrad Remastered） INR 2025-01 Spotlight Series PSPL 2025-01 MagicFest 2025 PF25 2025-01 Wizards Play Network 2025 PW25 2025-01 Foundations Commander FDC 2024-11 ファウンデーションズ （Foundations） FDN 2024-11 Foundations Jumpstart J25 2024-11 Foundations Promos PFDN 2024-11 Tales of Middle-earth Deluxe Commander Kit PLTC 2024-10 Duskmourn: House of Horror Commander DSC 2024-09 ダスクモーン：戦慄の館 （Duskmourn: House of Horror） DSK 2024-09 Duskmourn: House of Horror Promos PDSK 2024-09 Love Your LGS 2024 PLG24 2024-08 ブルームバロウ （Bloomburrow） BLB 2024-08 Bloomburrow Commander BLC 20"
+ },
+ "mediapartners /?view=meta": {
+  "status": 200,
+  "bytes": 2033067,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=meta",
+  "title": "MTGメタゲーム — スタンダードのデッキの使用率・勝率 | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-table\"> デッキ 使用率 デッキ数 勝率 Mono Green Landfall 9.4% 310 53.1% Jund Sacrifice 8.9% 293 56.1% Dimir Midrange 8.6% 285 53.7% Reanimator 6.4% 213 49.2% Izzet Spellementals 5.9% 195 45.2% Azorius Control 5.4% 180 47.4% Lifegain 5.0% 167 50.5% 4c Control 4.8% 160 52.1% Azorius Momo 3.7% 122 54.6% Dimir Control 3.2% 105 48.2% Boros Dwarves 2.9% 95 49.2% Boros Dragons 2.6% 85 50.8% Selesnya Aggro 2.5% 81 55.0% Izzet Control 2.2% 73 46.9% Selesnya Landfall 2.1% 70 46.1% Boros Momo 2.1% 68 51.0% Izzet Aggro 2.0% 66 54.6% Jeskai Artifacts 1.7% 57 57.6% Mono Black Aggro 1.5% 51 41.5% Azorius Artifacts 1.4% 46 50.2% Dimir Excruciator 1.0% 34 44.6% Golgari Midrange 1.0% 33 48.3% Rakdos Lizards 1.0% 32 46.2% Mono Red Aggro 0.8% 26 22.9% Selesnya Midrange 0.6% 20 Dimir Elementals 0.6% 19 57.1% Jeskai Control 0.5% 17 36.6% Mardu Discard 0.5% 17 42.2% Boros Aggro 0.5% 15 45.8% Dimir Oculus 0.4% 12 46.7% Izzet Looting 0.3% 11 Rakdos Discard 0.3% 10 36.7% Sultai Control 0.3% 10 35.5% Temur Temur Battlecrier 0.3% 10 51.5% Bant Airbending Combo 0.3% 9 54.5% Esper Self Bounce 0.3% 9 Temur Omniscience 0.3% 9 51.2% Azorius Aggro 0.2% 7 Grixis Control 0.2% 7 Gruul Aggro 0.2% 7 54.5% Jeskai Momo 0.2% 7 54.2% Simic Landfall 0.2% 7 31.8% Dimir Omniscience 0.2% 6 32.1% Mardu Aggro 0.2% 6 Simic Omniscience 0.2% 6 35.0% Bant Omniscience 0.1% 5 Gruul Delirium 0.1% 5 Gruul Midrange 0.1% 5 44.0% Jeskai Lessons 0.1% 5 Jeskai Manufacturing 0.1% 5 Rakdos Aggro 0.1% 5 Grixis Looting 0.1% 4 Izzet Dwarves 0.1% 4 38.1% Rakdos Midrange 0.1% 4 Sultai Midrange 0.1% 4 Temur Landfall 0.1% 4 Allies 0.1% 3 Boros Control 0.1% 3 Esper Control 0.1% 3 Izzet Lessons 0.1% 3 Jeskai Convoke 0.1% 3 Jund Delirium 0.1% 3 Temur Elementals 0.1% 3 5 Color Control 0.1% 2 Boros Manufacturing 0.1% 2 Esper Oculus 0.1% 2 Golgari Control 0.1% 2 Grixis Elementals 0.1% 2 Gruul Landfall 0.1% 2 Izzet Prowess 0.1% 2 Jund Midrange 0.1% 2 Mardu Sacrifice 0.1% 2 Rakdos Monument 0.1% 2 Sultai Elementals 0.1% 2 56.5% WUBR Control 0.1% 2 パイオニアのメタゲーム（直近30日） MTGの大会結果（26大会・737デッキ）から集計した、デッキごとの使用率と勝率。 デッキ 使用率 デッキ数 勝率 Golgari Midrange 15.5% 114 49.5% Izzet Creativity 5.6% 41 46.4% Simic Scapeshift 4.8% 35 64.7% Selesnya Stompy 4.5% 33 Izzet Cauldron 4.3% 32 48.9% Izzet Spellementals 4.3% 32 45.5% Izzet Prowess 4.1% 30 Mono Green Devotion 4.1% 30 48.3% Azorius Control 3.7% 27 Jund Sacrifice 3.4% 25 48.3% Temur Lessons 3.3% 24 62.9% Abzan Greasefang 3.1% 23 46.2% Mono Red Aggro 3.0% 22 Boros Aggro 2.7% 20 Selesnya Company 2.7% 20 Jeskai Lessons 2.3% 17 61.1% Phoenix 2.2% 16 Dimir Midrange 1.8% 13 Mono Black Midrange 1.8% 13 Mono White Humans 1.8% 13 Rakdos Aggro 1.5% 11 Orzhov Midrange 1.4% 10 Dimir Ninjas 1.2% 9 Boros Hammer Time 1.1% 8 Rakdos Midrange 0.8% 6 Izzet Lessons 0.7% 5 Lotus Strings 0.7% 5 Mono Green Stompy 0.7% 5 Dimir Self Bounce 0.5% 4 Mono White Hammer Time 0.5% 4 Spirits 0.5% 4 Boros Convoke 0.4% 3 Golgari Stompy 0.4% 3 Grixis Midrange 0.4% 3 Izzet Aggro 0.4% 3 Izzet Control 0.4% 3 Azorius Flash 0.3% 2 "
+ },
+ "mediapartners /?view=meta&format=modern": {
+  "status": 200,
+  "bytes": 1989466,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=meta&format=modern",
+  "title": "MTGメタゲーム — モダンのデッキの使用率・勝率 | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-table\"> デッキ 使用率 デッキ数 勝率 Broodscale 10.6% 234 56.4% Rakdos Midrange 8.8% 195 46.7% Azorius Control 6.6% 146 60.8% Boros Energy 6.6% 145 46.2% Prowess 6.3% 138 41.6% Amulet Titan 5.9% 131 60.0% Affinity 5.2% 115 50.0% Tron 4.0% 88 56.0% Ruby Storm 3.9% 85 45.8% Living End 3.2% 70 46.6% Goryo Reanimator 2.5% 55 44.1% Jeskai Energy 2.5% 55 59.4% Dimir Frog 2.3% 50 57.8% Neobrand 2.1% 47 43.8% Domain Zoo 1.9% 43 46.2% Esper Blink 1.8% 39 38.2% Samwise 1.6% 35 51.3% Black Eldrazi 1.5% 34 Grixis Reanimator 1.5% 33 61.9% Blue Belcher 1.0% 23 Grixis Affinity 1.0% 23 60.0% Esper Reanimator 0.9% 20 Izzet Cutter 0.9% 20 Devoted Combo 0.8% 18 41.7% Esper Midrange 0.8% 17 57.8% Rakdos Graveyard 0.8% 17 5 Color Creativity 0.6% 14 51.7% Jeskai Blink 0.6% 14 69.2% Necrodominance 0.6% 14 Hardened Scales 0.6% 13 Azorius Blink 0.5% 12 56.0% Cosmo Fling 0.5% 11 Murktide 0.5% 11 Ramp Eldrazi 0.5% 11 Selesnya Ritual 0.5% 11 Boros Ponza 0.5% 10 Burn 0.5% 10 Golgari Graveyard 0.5% 10 Hollow One 0.5% 10 Saheeli Combo 0.4% 9 Lantern 0.4% 8 Simic Ritual 0.4% 8 52.2% Dimir Control 0.3% 6 Jund Midrange 0.3% 6 Mono White Scam 0.3% 6 Song Of Creation 0.3% 6 Gruul Titan 0.2% 5 Omnath Ritual 0.2% 5 Breach Eldrazi 0.2% 4 Grixis Frog 0.2% 4 Grixis Wizards 0.2% 4 Gruul Aggro 0.2% 4 Izzet Wizards 0.2% 4 Mono Blue Loki 0.2% 4 Mono Green Ouroboroid 0.2% 4 Rakdos Aggro 0.2% 4 Titan Shift 0.2% 4 Yawgmoth 0.2% 4 Aggro Eldrazi 0.1% 3 Boros Belcher 0.1% 3 Eldrazi 0.1% 3 Grixis Scam 0.1% 3 Izzet Control 0.1% 3 Mono Red Aggro 0.1% 3 Phoenix 0.1% 3 5 Color Aggro 0.1% 2 Boros Aggro 0.1% 2 Dimir Reanimator 0.1% 2 Esper Frog 0.1% 2 Golgari Midrange 0.1% 2 Hammer Time 0.1% 2 Infect 0.1% 2 Kethis Combo 0.1% 2 Kiki Chord 0.1% 2 Mardu Midrange 0.1% 2 Mill 0.1% 2 Mono Red Ponza 0.1% 2 Mono White Energy 0.1% 2 Rakdos Shadow 0.1% 2 Soultrader Combo 0.1% 2"
+ },
+ "mediapartners /?view=events": {
+  "status": 200,
+  "bytes": 2008682,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=events",
+  "title": "大会カレンダー — MTGの店舗大会を探す | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-events\" data-crawler> 関東のMTG大会（これから30日・200件） 12月7日（月） 00:00 【推奨日】スタンダード・パイオニア・レガシー （吉祥寺店・東京都 武蔵野市） 00:00 【推奨日】月曜日は「モダン」と「レガシー」と「ミドルスクール」！ （秋葉原店・東京都 千代田区） 00:00 【キャンペーン】横浜店7周年記念プロモパック大配布キャンペーン （横浜店・神奈川県 横浜市） 11:00 構築各種平日朝の無料イベント[3回戦][無料] （トーナメントセンター東京・東京都 新宿区） 12:00 マジックリーグ （宇都宮店・栃木県 宇都宮市） 12:00 マジック・プレゼンツ：果敢に挑め （宇都宮店・栃木県 宇都宮市） 14:00 『マジック・プレゼンツ：果敢に挑め』 （高崎店・群馬県 高崎市） 14:00 マジック・リーグ （高崎店・群馬県 高崎市） 14:00 [常設]構築各種フォーマット[3回戦] （トーナメントセンター東京・東京都 新宿区） 15:00 Magic Academy：デッキ構築【初心者体験会】 （高崎店・群馬県 高崎市） 15:00 Magic Academy：マジックの遊び方【初心者体験会】 （高崎店・群馬県 高崎市） 15:00 【ブラケット2 基準】[15時]コマンダー交流会：甘口 [75分][2回戦] （大宮店・埼玉県 さいたま市） 15:00 マジックリーグ in 晴れる屋大宮店！ （大宮店・埼玉県 さいたま市） 15:00 Magic Academy：マジックの遊び方【初心者体験会】 （千葉店・千葉県 千葉市） 15:00 【常設】マジックリーグin千葉 （千葉店・千葉県 千葉市） 15:00 [カジュアルイベント]カオスシールド交流会 in 吉祥寺 （吉祥寺店・東京都 武蔵野市） 15:00 『マジック・プレゼンツ：果敢に挑め』 （吉祥寺店・東京都 武蔵野市） 15:00 カジュアルマジック！【スタンダード交流会】（15:00～22:00まで開催） （吉祥寺店・東京都 武蔵野市） 15:00 マジック・リーグ （吉祥寺店・東京都 武蔵野市） 15:00 『マジック・プレゼンツ：果敢に挑め』 （渋谷店・東京都 渋谷区） 15:00 マジック・リーグ （渋谷店・東京都 渋谷区） 15:00 『マジック・プレゼンツ：果敢に挑め』 （町田店・東京都 町田市） 15:00 マジック・リーグ （町田店・東京都 町田市） 15:00 「マジック・プレゼンツ：果敢に挑め」 （川崎店・神奈川県 川崎市） 15:00 マジックリーグ （横浜店・神奈川県 横浜市） 15:00 マジック・プレゼンツ：果敢に挑め （横浜店・神奈川県 横浜市） 16:00 マジック・アカデミー：デッキ構築【初心者体験会】 （渋谷店・東京都 渋谷区） 16:00 マジック・アカデミー：マジックの遊び方【初心者体験会】 （渋谷店・東京都 渋谷区） 16:00 Magic Academy：マジックの遊び方【初心者体験会】 （川崎店・神奈川県 川崎市） 16:00 マジック・アカデミー：デッキ構築【初心者体験会】 （川崎店・神奈川県 川崎市） 16:00 マジック・アカデミー：デッキ構築【初心者体験会】 （横浜店・神奈川県 横浜市） 17:00 マジック・アカデミー：デッキ構築【初心者体験会】 （宇都宮店・栃木県 宇都宮市） 17:00 マジック・アカデミー：デッキ構築【初心者体験会】 （大宮店・埼玉県 さいたま市） 17:00 [常設]構築各種フォーマット[3回戦] （トーナメントセンター東京・東京都 新宿区） 17:00 【ブラケット4】 夕方の部 コマンダー交流会：辛口《70分2回戦》 （吉祥寺店・東京都 武蔵野市） 17:00 【ルール0あり：ブラケット2 】夕方の部 コマンダー交流会：甘口《70分2回戦》 （吉祥寺店・東京都 武蔵野市） 17:00 コマンダー交流会：甘口(ブラケット2基準)17時の部[2回戦] （秋葉原店・東京都 千代田区） 17:30 晴れ吉さくっとデイリー（スタンダード・パイオニア・モダン・レガシー）【2回戦】 （吉祥寺店・東京都 武蔵野市） 18:00 【1回戦固定】刹那の戦い 18時の部【BO3】 （水戸店・茨城県 水戸市） 18:00 【毎週日・月曜日開催】Magic Academy：デッキ構築【初心者体験会】 （吉祥寺店・東京都 武蔵野市） 18:00 【ブラケット2推奨】コマンダー交流会：甘口 第1陣 （渋谷店・東京都 渋谷区） 18:00 【ブラケット3推奨】平日渋谷コマンダー 第1陣 18時 （渋谷店・東京都 渋谷区） 18:00 【ブラケット4推奨】コマンダー交流会:辛口 第1陣 （渋谷店・東京都 渋谷区） 18:00 『盛り上げハッピー！』コマンダー集会ー18時の部(特殊ルール) （町田店・東京都 町田市） 18:00 【1回戦固定】刹那の戦い 18時の部【BO3】 （町田店・東京都 町田市） 18:00 【1回戦固定】刹那の戦い ミドルスクール【BO3】 （秋葉原店・東京都 千代田区） 18:00 【1回戦固定】刹那の戦い モダン【BO3】 （秋葉原店・東京都 千代田区） 18:00 【1回戦固定】刹那の戦い レガシー【BO3】 （秋葉原店・東京都 千代田区） 18:00 【ビギナー向け】平日スタンダード練習会［BO3］［2回戦］ （川崎店・神奈川県 川崎市） 18:00 川崎さくっとデイリー！（パイオニア・モダン・レガシー） （川崎店・神奈川県 川崎市） 18:30 【1回戦】刹那の戦い【BO3】 （大宮店・埼玉県 さいたま市） 18:30 【1回戦固定】刹那の戦い【BO3】 （千葉店・千葉県 千葉市） 18:30 千葉店コマンダー集会[1回戦][60分] （千葉店・千葉県 千葉市） 18:30 Magic Academy：マジックの遊び方【初心者体験会】 （トーナメントセンター東京・東京都 新宿区） 18:30 マジック・アカデミー：デッキ構築【初心者体験会】 （トーナメントセンター東京・東京都 新宿区） 18:30 【1回戦固定】刹那の戦い (スタンダード・パイオニア・モダン・レガシー)【BO3】 （吉祥寺店・東京都 武蔵野市） 18:30 マジック・プレゼンツ：果敢に挑め （秋葉原店・東京都 千代田区） 18:30 マジック・リーグ【12月プロモ《平地》＆《宝物トークン》】 （秋葉原店・東京都 千代田区） 18:30 コマンダー交流会：甘口(ブラケット2基準) （横浜店・神奈川県 横浜市） 18:30 コマンダー集会【夕方の部】[ブラケット3推奨] （横浜店・神奈川県 横浜市） 19:00 スタンダード・クロニクル[3回戦] （水戸店・茨城県 水戸市） 19:00 平日デイリーイベント 19時の部 【スタンダード・レガシー推奨日】[3回戦] （水戸店・茨城県 水戸市） 19:00 ガチコマ！情け無用コマンダー[2ラウンド] （宇都宮店・栃木県 宇都宮市） 19:00 平日デイリー[3回"
+ },
+ "mediapartners /?view=prices": {
+  "status": 200,
+  "bytes": 1984832,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=prices",
+  "title": "価格の動き — MTGカードの値上がり・値下がり | 悪知恵（warujie）",
+  "crawler_text": "class=\"crawler-movers\" data-crawler> 値上がりしたMTGのカード（米国・直近7日、2026-12-06まで） Darklight Phoenix （Reality Fracture Promos）$4.09 → $16.66（+307%） Xanathar, Guild Kingpin （Adventures in the Forgotten Realms Promos）$7.50 → $30.39（+305%） Kiora, Sovereign of the Deep （March of the Machine: The Aftermath）$3.19 → $8.45（+165%） Unholy Strength （Seventh Edition）$2.91 → $7.70（+165%） Elvish Lyrist （Seventh Edition）$4.27 → $10.60（+148%） Liliana, Dreadhorde General （Foundations Promos）$9.06 → $18.80（+108%） Lava Axe （Seventh Edition）$2.79 → $5.62（+101%） Icy Manipulator （Limited Edition Alpha）$745.47 → $1492.65（+100%） Turbulent Shore （Reality Fracture Commander）$2.44 → $4.76（+95%） Cockatrice （Unlimited Edition）$16.92 → $32.01（+89%） Command Chair （Star Trek Commander）$2.95 → $5.45（+85%） Basalt Monolith （Limited Edition Alpha）$165.00 → $300.00（+82%） Exemplar of Light （Foundations Commander）$3.27 → $5.73（+75%） Scute Swarm （Star Trek Commander）$2.44 → $4.23（+73%） Uthden Troll （Limited Edition Alpha）$46.80 → $79.65（+70%） Warp Speed （Star Trek）$2.58 → $4.37（+69%） Nanogene Conversion （Doctor Who）$32.77 → $53.47（+63%） Storm King's Thunder （Battle for Baldur's Gate Promos）$4.10 → $6.69（+63%） Biorhythm （Secret Lair Countdown）$7.30 → $11.83（+62%） The Keeper of Four Scythes （Unknown Event）$24.99 → $39.99（+60%） An Offer You Can't Refuse （The Zeta Set）$2.43 → $3.88（+60%） Quark's Bar （Star Trek）$2.38 → $3.78（+59%） Trostani, Selesnya's Voice （Commander 2019）$3.41 → $5.37（+58%） Runic Armasaur （Core Set 2019）$2.23 → $3.51（+57%） Gallifrey Falls // No More （Doctor Who）$7.86 → $12.36（+57%） Plains （Arena League 2005）$2.54 → $3.99（+57%） Storm Crow （Seventh Edition）$16.44 → $25.75（+57%） Huatli, Radiant Champion （Rivals of Ixalan Promos）$6.09 → $9.51（+56%） Captain Janeway, Endgame （Star Trek Commander）$6.06 → $9.30（+54%） Jeweled Lotus （Commander Legends）$39.92 → $60.91（+53%） Cultivator Colossus （Innistrad: Crimson Vow Promos）$6.88 → $10.37（+51%） Goblin Gardener （Seventh Edition）$8.03 → $12.00（+49%） Renewing Touch （Portal Second Age）$2.45 → $3.65（+49%） Twilight Diviner （Lorwyn Eclipsed）$2.05 → $3.05（+49%） Doctor Octopus, Master Planner （Marvel's Spider-Man）$2.17 → $3.20（+48%） Brass's Bounty （Rivals of Ixalan Promos）$4.56 → $6.70（+47%） Mother of Runes （Friday Night Magic 2004）$30.66 → $44.99（+47%） The Tarrasque （Adventures in the Forgotten Realms Promos）$54.94 → $79.99（+46%） Khan, Vengeful Heart （Star Trek）$3.53 → $5.13（+45%） Eerie Interlude （The Zeta Set）$4.52 → $6.56（+45%） Purelace （Unlimited Edition）$5.52 → $8.00（+45%） Fateful Discovery （The Hobbit）$3.90 → $5.64（+45%） Larceny （Eighth Edition）$3.95 → $5.66（+43%） Godless Shrine （Star Trek）$47.02 → $67.17（+43%） Beluna Grandsquall // Seek Thrills （Wilds of Eldraine Promos）$3.50 → $4.99（+43%） Wizards of Thay （Battle for Baldur's Gate Promos）$4.10 → $5.84（+42%） Data, Professor of Humanities （Star Trek Commander）$4.04 → $5.75（+42%） Cephalid Facetaker （New Capenna Commander Promos）$26.51 → $37.64（+42%） Sigil of Sleep （Urza's Destiny）$6.72 → $9.52（+42"
+ },
+ "mediapartners /?view=finder": {
+  "status": 200,
+  "bytes": 1978535,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=finder",
+  "title": "悪知恵（warujie）— 効果テキストで探せるMTGカード検索",
+  "crawler_text": ""
+ },
+ "mediapartners /ads.txt": {
+  "status": 200,
+  "bytes": 59,
+  "xrobots": null,
+  "canonical": null,
+  "title": null,
+  "crawler_text": "",
+  "body": "google.com, pub-8881671674219544, DIRECT, f08c47fec0942fa0\n"
+ },
+ "mediapartners /robots.txt": {
+  "status": 200,
+  "bytes": 107,
+  "xrobots": null,
+  "canonical": null,
+  "title": null,
+  "crawler_text": "",
+  "body": "User-agent: *\nDisallow: /data/\nDisallow: /seo/\nDisallow: /contact\n\nSitemap: https://warujie.jp/sitemap.xml\n"
+ },
+ "browser /": {
+  "status": 200,
+  "bytes": 1978523,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/",
+  "title": "悪知恵（warujie）— 効果テキストで探せるMTGカード検索",
+  "crawler_text": "",
+  "about_raw_text": "このサイトについて データの出典とライセンス 悪知恵は次のデータとサービスを使っています。各サービスの条件（ライセンス・利用規約）に沿って使っており、ショップの在庫や価格は許可を得たお店のものだけを載せています。 プライバシー 価格と情報について ファンコンテンツ・ポリシー 悪知恵 (Warujie) is unofficial Fan Content permitted under the Fan Content Policy . Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. お問い合わせ ご意見・不具合・掲載の停止のご依頼は、こちらのアドレスへどうぞ： … お問い合わせフォームから送る <!-- the contact form"
+ },
+ "browser /?view=about": {
+  "status": 200,
+  "bytes": 1978534,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?view=about",
+  "title": "悪知恵（warujie）— 効果テキストで探せるMTGカード検索",
+  "crawler_text": "",
+  "about_raw_text": "このサイトについて データの出典とライセンス 悪知恵は次のデータとサービスを使っています。各サービスの条件（ライセンス・利用規約）に沿って使っており、ショップの在庫や価格は許可を得たお店のものだけを載せています。 プライバシー 価格と情報について ファンコンテンツ・ポリシー 悪知恵 (Warujie) is unofficial Fan Content permitted under the Fan Content Policy . Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. お問い合わせ ご意見・不具合・掲載の停止のご依頼は、こちらのアドレスへどうぞ： … お問い合わせフォームから送る <!-- the contact form"
+ },
+ "browser /?card=b68be6a7-0515-42e0-abe9-b3f14b118c19": {
+  "status": 200,
+  "bytes": 1978565,
+  "xrobots": "noindex",
+  "canonical": "https://warujie.jp/?card=b68be6a7-0515-42e0-abe9-b3f14b118c19",
+  "title": "悪知恵（warujie）— 効果テキストで探せるMTGカード検索",
+  "crawler_text": ""
+ }
+}
