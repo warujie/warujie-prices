@@ -1,0 +1,23 @@
+name: Probe live site (throwaway)
+on:
+  push:
+    branches: [claude/project-thread-iz0o34]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          ( set -x
+            UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36"
+            B=https://warujie.warujie-mtg.workers.dev
+            curl -sS --compressed -A "$UA" "$B/" -o live.html; sha256sum live.html; wc -c live.html
+            grep -c "cardnav\|lifeThrow\|menuGuide\|SHIME_ICONS" live.html
+            grep -c "adSlot\|renderHomeShop\|shimeThief\|jpOffersHtml" live.html
+            for p in /guide/ /guide/slang /operator /privacy /updates /themes/shime-voice-1.mp3 /ads.txt; do
+              echo "$p $(curl -sS -o /dev/null -w '%{http_code} %{size_download}' -A "$UA" "$B$p")"; done
+            curl -sS --compressed -A "$UA" "$B/guide/" | grep -o '<title>[^<]*' ) > probe_live.log 2>&1 || true
+          git config user.name probe; git config user.email probe@users.noreply.github.com
+          git add probe_live.log; git commit -m "probe log [skip ci]"; git push
