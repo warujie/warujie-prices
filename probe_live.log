@@ -1,0 +1,42 @@
++ UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36'
++ B=https://warujie.warujie-mtg.workers.dev
++ curl -sS --compressed -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36' https://warujie.warujie-mtg.workers.dev/ -o live.html
++ sha256sum live.html
+4459b2eb1a56d9eae758d7db38f37581445dde555fa8e94b2eb7a3e879f0ea5f  live.html
++ wc -c live.html
+2180616 live.html
++ grep -c 'cardnav\|lifeThrow\|menuGuide\|SHIME_ICONS' live.html
+43
++ grep -c 'adSlot\|renderHomeShop\|shimeThief\|jpOffersHtml' live.html
+0
++ for p in /guide/ /guide/slang /operator /privacy /updates /themes/shime-voice-1.mp3 /ads.txt
+++ curl -sS -o /dev/null -w '%{http_code} %{size_download}' -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36' https://warujie.warujie-mtg.workers.dev/guide/
++ echo '/guide/ 200 12106'
+/guide/ 200 12106
++ for p in /guide/ /guide/slang /operator /privacy /updates /themes/shime-voice-1.mp3 /ads.txt
+++ curl -sS -o /dev/null -w '%{http_code} %{size_download}' -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36' https://warujie.warujie-mtg.workers.dev/guide/slang
++ echo '/guide/slang 200 31697'
+/guide/slang 200 31697
++ for p in /guide/ /guide/slang /operator /privacy /updates /themes/shime-voice-1.mp3 /ads.txt
+++ curl -sS -o /dev/null -w '%{http_code} %{size_download}' -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36' https://warujie.warujie-mtg.workers.dev/operator
++ echo '/operator 200 14507'
+/operator 200 14507
++ for p in /guide/ /guide/slang /operator /privacy /updates /themes/shime-voice-1.mp3 /ads.txt
+++ curl -sS -o /dev/null -w '%{http_code} %{size_download}' -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36' https://warujie.warujie-mtg.workers.dev/privacy
++ echo '/privacy 200 18416'
+/privacy 200 18416
++ for p in /guide/ /guide/slang /operator /privacy /updates /themes/shime-voice-1.mp3 /ads.txt
+++ curl -sS -o /dev/null -w '%{http_code} %{size_download}' -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36' https://warujie.warujie-mtg.workers.dev/updates
++ echo '/updates 200 22247'
+/updates 200 22247
++ for p in /guide/ /guide/slang /operator /privacy /updates /themes/shime-voice-1.mp3 /ads.txt
+++ curl -sS -o /dev/null -w '%{http_code} %{size_download}' -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36' https://warujie.warujie-mtg.workers.dev/themes/shime-voice-1.mp3
++ echo '/themes/shime-voice-1.mp3 200 5268'
+/themes/shime-voice-1.mp3 200 5268
++ for p in /guide/ /guide/slang /operator /privacy /updates /themes/shime-voice-1.mp3 /ads.txt
+++ curl -sS -o /dev/null -w '%{http_code} %{size_download}' -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36' https://warujie.warujie-mtg.workers.dev/ads.txt
++ echo '/ads.txt 200 59'
+/ads.txt 200 59
++ curl -sS --compressed -A 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36' https://warujie.warujie-mtg.workers.dev/guide/
++ grep -o '<title>[^<]*'
+<title>ガイド | 悪知恵（warujie）
