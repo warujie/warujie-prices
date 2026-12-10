@@ -1,4 +1,4 @@
-# throwaway: screenshots of the staging site's proxy page in Japanese and English (never merge)
+# throwaway: screenshots of the staging site's proxy page in Japanese and English, round 2 (never merge)
 import json, time
 from playwright.sync_api import sync_playwright
 SITE = "https://staging-warujie.warujie-mtg.workers.dev/"
