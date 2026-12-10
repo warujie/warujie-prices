@@ -15,7 +15,7 @@ jobs:
         with: { node-version: '22' }
       - run: ( python3 probe/staging_check.py ) > probe/log_staging.txt 2>&1 || true
         env:
-          BASES: https://publish-2026-12-10-adsense-pages-warujie.warujie-mtg.workers.dev
+          BASES: https://warujie.warujie-mtg.workers.dev
       - run: |
           git config user.name probe; git config user.email probe@users.noreply.github.com
           rm -rf node_modules package-lock.json

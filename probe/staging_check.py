@@ -33,4 +33,4 @@ for B in BASES:
     print("footer operator", "/operator" in ft, "privacy line", re.sub(r"<[^>]+>", "", (re.search(r'id="footPrivacy"[^>]*>(.*?)</p>', ft, re.S) or [None, ""])[1]))
     s, h, t = get('/')
     print('index sha256', hashlib.sha256(t.encode('utf-8')).hexdigest(), 'proxy menu', 'menuProxy' in t, 'adSlot', 'adSlot' in t, 'rakuten', '/shop/rakuten' in t)
-print("run 4: publish preview + live")
+print("run 5: live after the publish e280d6be")
