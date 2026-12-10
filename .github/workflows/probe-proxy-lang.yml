@@ -1,0 +1,17 @@
+name: Probe proxy language shots (throwaway)
+on: push
+permissions: { contents: write }
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/claude/project-thread-i7t0u1'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          mkdir -p probe_out
+          ( pip install playwright==1.49.1 && python -m playwright install --with-deps chromium && sudo apt-get install -y fonts-noto-cjk && python probe/proxy_lang.py ) > probe_out/log.txt 2>&1 || true
+          tail -30 probe_out/log.txt
+          git config user.name probe; git config user.email probe@users.noreply.github.com
+          git add probe_out && git commit -m "probe result [skip ci]" && git push
