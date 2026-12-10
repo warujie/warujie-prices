@@ -1,3 +1,4 @@
+===== https://publish-2026-12-10-adsense-pages-warujie.warujie-mtg.workers.dev
 /operator 404 operator-links 0 運営者情報 0
 /operator.html 404 operator-links 0 運営者情報 0
 /privacy 200 operator-links 0 運営者情報 0
@@ -10,4 +11,5 @@ privacy settings link True
 about person 200 lead True privacy link True operator False h2 1 title 悪知恵（warujie）— 効果テキストで探せるMTGカード検索
 about googlebot 200 lead True privacy link True operator False h2 1 title このサイトについて — データの出典とライセンス | 悪知恵（warujie）
 footer operator False privacy line 会員登録・アクセス解析はありません。広告とCookieについてはプライバシーポリシーをご覧ください。
-rerun 3
+index sha256 2153fbb674088bc5ac73e1d860da2fa4f5d44e997145aa4cf79f8bda5d0c9210 proxy menu True adSlot False rakuten False
+run 4: publish preview + live
