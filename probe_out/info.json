@@ -1,0 +1,256 @@
+{
+ "computer-ja": [
+  {
+   "name": "Lightning Bolt",
+   "l": "ja",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/b/6/b68be6a7-0515-42e0-abe9-b3f14b118c19.jpg"
+   ]
+  },
+  {
+   "name": "Psychic Frog",
+   "l": "ja",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/1/5/1573d78a-faa1-4caa-9dc2-d179bfed17b9.jpg"
+   ]
+  },
+  {
+   "name": "Ragavan, Nimble Pilferer",
+   "l": "ja",
+   "s": "mh2",
+   "printLang": "ja",
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/0/8/08840968-fc72-4f03-9036-73ae3d03fe0a.jpg?1782881343"
+   ]
+  },
+  {
+   "name": "Delver of Secrets // Insectile Aberration",
+   "l": "ja",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/c/0/c0cea2af-422d-4718-913c-56a1d1c33ba9.jpg",
+    "https://cards.scryfall.io/normal/back/c/0/c0cea2af-422d-4718-913c-56a1d1c33ba9.jpg"
+   ]
+  },
+  {
+   "name": "Sheoldred, the Apocalypse",
+   "l": "ja",
+   "s": "dmu",
+   "printLang": "ja",
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/3/2/32ad175b-6b17-426c-b03d-1de732e1876e.jpg?1782844718"
+   ]
+  },
+  {
+   "name": "Murktide Regent",
+   "l": "ja",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/4/8/48b7c967-9756-4b1c-93da-372245a2ae6c.jpg"
+   ]
+  }
+ ],
+ "computer-en": [
+  {
+   "name": "Lightning Bolt",
+   "l": "en",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/4/3/435589bb-27c6-4a6d-9d63-394d5092b9d8.jpg?1783942371"
+   ]
+  },
+  {
+   "name": "Psychic Frog",
+   "l": "en",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/6/8/68924203-c3d9-41ce-8ca8-c6dd491eb3ca.jpg?1783911246"
+   ]
+  },
+  {
+   "name": "Ragavan, Nimble Pilferer",
+   "l": "en",
+   "s": "mh2",
+   "printLang": "en",
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/a/9/a9738cda-adb1-47fb-9f4c-ecd930228c4d.jpg?1791803835"
+   ]
+  },
+  {
+   "name": "Delver of Secrets // Insectile Aberration",
+   "l": "en",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/1/1/11bf83bb-c95b-4b4f-9a56-ce7a1816307a.jpg?1783940984",
+    "https://cards.scryfall.io/normal/back/1/1/11bf83bb-c95b-4b4f-9a56-ce7a1816307a.jpg?1783940984"
+   ]
+  },
+  {
+   "name": "Sheoldred, the Apocalypse",
+   "l": "en",
+   "s": "dmu",
+   "printLang": "en",
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/d/6/d67be074-cdd4-41d9-ac89-0a0456c4e4b2.jpg?1783921327"
+   ]
+  },
+  {
+   "name": "Murktide Regent",
+   "l": "en",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/2/0/20c4aae1-7665-4df7-bd51-a1d95bf8a17d.jpg?1783926875"
+   ]
+  }
+ ],
+ "computer-errors": [],
+ "phone-ja": [
+  {
+   "name": "Lightning Bolt",
+   "l": "ja",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/b/6/b68be6a7-0515-42e0-abe9-b3f14b118c19.jpg"
+   ]
+  },
+  {
+   "name": "Psychic Frog",
+   "l": "ja",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/1/5/1573d78a-faa1-4caa-9dc2-d179bfed17b9.jpg"
+   ]
+  },
+  {
+   "name": "Ragavan, Nimble Pilferer",
+   "l": "ja",
+   "s": "mh2",
+   "printLang": "ja",
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/0/8/08840968-fc72-4f03-9036-73ae3d03fe0a.jpg?1782881343"
+   ]
+  },
+  {
+   "name": "Delver of Secrets // Insectile Aberration",
+   "l": "ja",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/c/0/c0cea2af-422d-4718-913c-56a1d1c33ba9.jpg",
+    "https://cards.scryfall.io/normal/back/c/0/c0cea2af-422d-4718-913c-56a1d1c33ba9.jpg"
+   ]
+  },
+  {
+   "name": "Sheoldred, the Apocalypse",
+   "l": "ja",
+   "s": "dmu",
+   "printLang": "ja",
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/3/2/32ad175b-6b17-426c-b03d-1de732e1876e.jpg?1782844718"
+   ]
+  },
+  {
+   "name": "Murktide Regent",
+   "l": "ja",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/4/8/48b7c967-9756-4b1c-93da-372245a2ae6c.jpg"
+   ]
+  }
+ ],
+ "phone-en": [
+  {
+   "name": "Lightning Bolt",
+   "l": "en",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/4/3/435589bb-27c6-4a6d-9d63-394d5092b9d8.jpg?1783942371"
+   ]
+  },
+  {
+   "name": "Psychic Frog",
+   "l": "en",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/6/8/68924203-c3d9-41ce-8ca8-c6dd491eb3ca.jpg?1783911246"
+   ]
+  },
+  {
+   "name": "Ragavan, Nimble Pilferer",
+   "l": "en",
+   "s": "mh2",
+   "printLang": "en",
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/a/9/a9738cda-adb1-47fb-9f4c-ecd930228c4d.jpg?1791803835"
+   ]
+  },
+  {
+   "name": "Delver of Secrets // Insectile Aberration",
+   "l": "en",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/1/1/11bf83bb-c95b-4b4f-9a56-ce7a1816307a.jpg?1783940984",
+    "https://cards.scryfall.io/normal/back/1/1/11bf83bb-c95b-4b4f-9a56-ce7a1816307a.jpg?1783940984"
+   ]
+  },
+  {
+   "name": "Sheoldred, the Apocalypse",
+   "l": "en",
+   "s": "dmu",
+   "printLang": "en",
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/d/6/d67be074-cdd4-41d9-ac89-0a0456c4e4b2.jpg?1783921327"
+   ]
+  },
+  {
+   "name": "Murktide Regent",
+   "l": "en",
+   "s": "",
+   "printLang": null,
+   "usualEn": "",
+   "faces": [
+    "https://cards.scryfall.io/normal/front/2/0/20c4aae1-7665-4df7-bd51-a1d95bf8a17d.jpg?1783926875"
+   ]
+  }
+ ],
+ "phone-errors": []
+}
