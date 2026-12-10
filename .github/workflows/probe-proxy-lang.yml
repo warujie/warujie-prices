@@ -11,7 +11,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: |
           mkdir -p probe_out
-          ( pip install playwright==1.49.1 && python -m playwright install --with-deps chromium && sudo apt-get install -y fonts-noto-cjk && python probe/proxy_lang.py; curl -s --compressed -A 'Mozilla/5.0 warujie-probe' https://warujie.warujie-mtg.workers.dev/ -o live.html; echo "live size $(wc -c < live.html) menuProxy $(grep -c 'id=\"menuProxy\"' live.html) pxSetLang $(grep -c 'function pxSetLang' live.html) PX_USUAL_EN $(grep -c 'PX_USUAL_EN' live.html)" > probe_out/live.txt ) > probe_out/log.txt 2>&1 || true
+          ( pip install playwright==1.49.1 && python -m playwright install --with-deps chromium && sudo apt-get install -y fonts-noto-cjk && python probe/proxy_lang.py ) > probe_out/log.txt 2>&1 || true
           tail -30 probe_out/log.txt
           git config user.name probe; git config user.email probe@users.noreply.github.com
           git add probe_out && git commit -m "probe result [skip ci]" && git push
