@@ -1,4 +1,4 @@
-# throwaway: screenshots of the staging site's proxy page in Japanese and English, round 2 (never merge)
+# throwaway: screenshots of the staging site's proxy page in Japanese and English, round 3 (never merge)
 import json, time
 from playwright.sync_api import sync_playwright
 SITE = "https://staging-warujie.warujie-mtg.workers.dev/"
@@ -28,8 +28,15 @@ with sync_playwright() as p:
         if size == "computer":
             page.click('button[data-px-opt="m"][data-v="text"]'); page.wait_for_timeout(1500)
             page.screenshot(path=f"probe_out/computer-en-text.png")
+            page.evaluate("() => { window.print = () => { window.__printed = 1 }; }")
+            page.click('#pxCtl [data-px-act="print"]'); page.wait_for_function("window.__printed === 1", timeout=60000)
+            page.emulate_media(media="print"); page.pdf(path="probe_out/print-en-text.pdf", prefer_css_page_size=True, print_background=True)
+            page.emulate_media(media="screen"); page.wait_for_timeout(2000)
             page.click('button[data-px-opt="m"][data-v="img"]'); page.wait_for_timeout(500)
-            page.pdf(path="probe_out/unused.pdf") if False else None
+            page.evaluate("() => { window.__printed = 0; }")
+            page.click('#pxCtl [data-px-act="print"]'); page.wait_for_function("window.__printed === 1", timeout=60000)
+            page.emulate_media(media="print"); page.pdf(path="probe_out/print-en-img.pdf", prefer_css_page_size=True, print_background=True)
+            page.emulate_media(media="screen")
         out[size + "-errors"] = errs
         ctx.close()
     b.close()
