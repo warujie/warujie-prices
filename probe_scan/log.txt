@@ -1,0 +1,95 @@
+Sol Ring 60 50
+Lightning Bolt 60 15
+Counterspell 60 21
+Swords to Plowshares 60 42
+Llanowar Elves 60 15
+Arcane Signet 60 42
+Command Tower 60 53
+Cultivate 59 38
+Evolving Wilds 60 57
+Opt 19 13
+retry https://api.scryfall.com/cards/named?exact=Brainstorm HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Brainstorm HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Brainstorm HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Brainstorm HTTP Error 429: Too Many Requests
+no card Brainstorm
+retry https://api.scryfall.com/cards/named?exact=Ponder HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Ponder HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Ponder HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Ponder HTTP Error 429: Too Many Requests
+no card Ponder
+retry https://api.scryfall.com/cards/named?exact=Dark+Ritual HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Dark+Ritual HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Dark+Ritual HTTP Error 429: Too Many Requests
+Dark Ritual 58 7
+Thoughtseize 13 7
+Fatal Push 18 5
+Path to Exile 60 32
+Negate 33 22
+Shock 35 17
+Duress 42 18
+Murder 22 17
+Lightning Strike 13 10
+Serra Angel 60 25
+Shivan Dragon 48 18
+retry https://api.scryfall.com/cards/named?exact=Mind+Stone HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Mind+Stone HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Mind+Stone HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Mind+Stone HTTP Error 429: Too Many Requests
+no card Mind Stone
+retry https://api.scryfall.com/cards/named?exact=Rampant+Growth HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Rampant+Growth HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Rampant+Growth HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Rampant+Growth HTTP Error 429: Too Many Requests
+no card Rampant Growth
+retry https://api.scryfall.com/cards/named?exact=Beast+Within HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Beast+Within HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Beast+Within HTTP Error 429: Too Many Requests
+Beast Within 41 30
+Chaos Warp 57 34
+Swiftfoot Boots 48 32
+Lightning Greaves 56 24
+Esper Sentinel 7 2
+The One Ring 10 4
+Sheoldred, the Apocalypse 8 4
+Orcish Bowmasters 6 3
+Fable of the Mirror-Breaker 6 1
+Monastery Swiftspear 13 6
+retry https://api.scryfall.com/cards/named?exact=Lotus+Petal HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Lotus+Petal HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Lotus+Petal HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Lotus+Petal HTTP Error 429: Too Many Requests
+no card Lotus Petal
+retry https://api.scryfall.com/cards/named?exact=Ancient+Tomb HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Ancient+Tomb HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Ancient+Tomb HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Ancient+Tomb HTTP Error 429: Too Many Requests
+no card Ancient Tomb
+retry https://api.scryfall.com/cards/named?exact=Cyclonic+Rift HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Cyclonic+Rift HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Cyclonic+Rift HTTP Error 429: Too Many Requests
+Cyclonic Rift 15 13
+Rhystic Study 15 4
+Smothering Tithe 14 9
+Demonic Tutor 25 6
+Thalia, Guardian of Thraben 19 6
+Ragavan, Nimble Pilferer 12 4
+Giant Growth 58 17
+Unholy Strength 25 3
+Llanowar Wastes 23 14
+Fabled Passage 29 14
+retry https://api.scryfall.com/cards/named?exact=Heroic+Intervention HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Heroic+Intervention HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Heroic+Intervention HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Heroic+Intervention HTTP Error 429: Too Many Requests
+no card Heroic Intervention
+retry https://api.scryfall.com/cards/named?exact=Teferi%27s+Protection HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Teferi%27s+Protection HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Teferi%27s+Protection HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Teferi%27s+Protection HTTP Error 429: Too Many Requests
+no card Teferi's Protection
+retry https://api.scryfall.com/cards/named?exact=Ornithopter HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Ornithopter HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Ornithopter HTTP Error 429: Too Many Requests
+Ornithopter 30 9
+pictures 7224
