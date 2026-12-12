@@ -1,0 +1,52 @@
+{'lang:ja': 63783, 'lang:ja is:hires': 9196, 'lang:ja year<2003': 6821, 'lang:ja year<2003 is:hires': 145, 'lang:ja year>=2003 is:hires': 9051, 'lang:ja year>=2003': 56962}
+Armageddon {'ja': {'highres_scan': 4, 'lowres': 1, 'placeholder': 5}, 'en': {'highres_scan': 28, 'lowres': 3}}
+Wrath of God {'en': {'highres_scan': 50, 'lowres': 3}, 'ja': {'highres_scan': 4, 'lowres': 9, 'placeholder': 7}}
+Shivan Dragon {'en': {'highres_scan': 43, 'lowres': 5}, 'ja': {'highres_scan': 5, 'lowres': 13, 'placeholder': 6}}
+Serra Angel {'en': {'highres_scan': 58, 'lowres': 4}, 'ja': {'highres_scan': 7, 'lowres': 18, 'placeholder': 4}}
+Counterspell {'en': {'highres_scan': 78, 'lowres': 6}, 'ja': {'highres_scan': 5, 'lowres': 16, 'placeholder': 6}}
+Dark Ritual {'en': {'highres_scan': 53, 'lowres': 5}, 'ja': {'highres_scan': 3, 'lowres': 4, 'placeholder': 8}}
+Lightning Bolt {'en': {'highres_scan': 67, 'lowres': 9}, 'ja': {'highres_scan': 4, 'lowres': 11, 'placeholder': 2}}
+Giant Growth {'en': {'highres_scan': 53, 'lowres': 5}, 'ja': {'highres_scan': 6, 'lowres': 11, 'placeholder': 7}}
+retry https://api.scryfall.com/cards/named?exact=Disenchant HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Disenchant HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Disenchant HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Disenchant HTTP Error 429: Too Many Requests
+no card Disenchant
+retry https://api.scryfall.com/cards/named?exact=Hypnotic+Specter HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Hypnotic+Specter HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Hypnotic+Specter HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Hypnotic+Specter HTTP Error 429: Too Many Requests
+no card Hypnotic Specter
+retry https://api.scryfall.com/cards/named?exact=Birds+of+Paradise HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Birds+of+Paradise HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Birds+of+Paradise HTTP Error 429: Too Many Requests
+Birds of Paradise {'en': {'highres_scan': 51, 'lowres': 5}, 'ja': {'highres_scan': 2, 'lowres': 15, 'placeholder': 6}}
+Llanowar Elves {'en': {'highres_scan': 59, 'lowres': 7}, 'ja': {'highres_scan': 5, 'lowres': 10, 'placeholder': 6}}
+Swords to Plowshares {'en': {'highres_scan': 92, 'lowres': 7}, 'ja': {'highres_scan': 7, 'lowres': 35, 'placeholder': 3}}
+Unsummon {'en': {'highres_scan': 32, 'lowres': 2}, 'ja': {'highres_scan': 3, 'lowres': 8, 'placeholder': 5}}
+Terror {'en': {'highres_scan': 27, 'lowres': 3}, 'ja': {'lowres': 3, 'placeholder': 5}}
+Pacifism {'en': {'highres_scan': 37}, 'ja': {'highres_scan': 2, 'lowres': 14, 'placeholder': 8}}
+Shock {'en': {'highres_scan': 34, 'lowres': 1}, 'ja': {'highres_scan': 6, 'lowres': 11, 'placeholder': 6}}
+Wild Growth {'en': {'highres_scan': 27, 'lowres': 2}, 'ja': {'lowres': 6, 'highres_scan': 1, 'placeholder': 5}}
+Stone Rain {'en': {'lowres': 3, 'highres_scan': 30}, 'ja': {'highres_scan': 1, 'lowres': 2, 'placeholder': 13}}
+Sengir Vampire {'en': {'highres_scan': 34, 'lowres': 2}, 'ja': {'highres_scan': 2, 'lowres': 8, 'placeholder': 4}}
+Prodigal Sorcerer {'en': {'highres_scan': 20, 'lowres': 3}, 'ja': {'lowres': 1, 'placeholder': 5, 'highres_scan': 1}}
+retry https://api.scryfall.com/cards/search?q=oracleid%3A3608f1f7-8dc5-4dd1-ae91-c830e1de9529+%28lang%3Aen+or+lang%3Aja%29&unique=prints&include_multilingual=true&order=released&dir=desc HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/search?q=oracleid%3A3608f1f7-8dc5-4dd1-ae91-c830e1de9529+%28lang%3Aen+or+lang%3Aja%29&unique=prints&include_multilingual=true&order=released&dir=desc HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/search?q=oracleid%3A3608f1f7-8dc5-4dd1-ae91-c830e1de9529+%28lang%3Aen+or+lang%3Aja%29&unique=prints&include_multilingual=true&order=released&dir=desc HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/search?q=oracleid%3A3608f1f7-8dc5-4dd1-ae91-c830e1de9529+%28lang%3Aen+or+lang%3Aja%29&unique=prints&include_multilingual=true&order=released&dir=desc HTTP Error 429: Too Many Requests
+Icy Manipulator {}
+retry https://api.scryfall.com/cards/named?exact=Howling+Mine HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Howling+Mine HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Howling+Mine HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Howling+Mine HTTP Error 429: Too Many Requests
+no card Howling Mine
+retry https://api.scryfall.com/cards/named?exact=Fireball HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Fireball HTTP Error 429: Too Many Requests
+retry https://api.scryfall.com/cards/named?exact=Fireball HTTP Error 429: Too Many Requests
+Fireball {'en': {'highres_scan': 40, 'lowres': 3}, 'ja': {'lowres': 8, 'placeholder': 4}}
+Tranquility {'en': {'lowres': 2, 'highres_scan': 18}, 'ja': {'placeholder': 8}}
+Lord of Atlantis {'en': {'highres_scan': 22, 'lowres': 3}, 'ja': {'lowres': 1, 'highres_scan': 3, 'placeholder': 5}}
+Mahamoti Djinn {'en': {'lowres': 2, 'highres_scan': 24}, 'ja': {'lowres': 5, 'placeholder': 4, 'highres_scan': 1}}
+Royal Assassin {'en': {'highres_scan': 24, 'lowres': 3}, 'ja': {'lowres': 9, 'placeholder': 4, 'highres_scan': 1}}
+pictures 3038
