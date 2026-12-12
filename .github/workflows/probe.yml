@@ -1,0 +1,11 @@
+name: probe staging cons
+on: { push: { branches: [probe-staging-cons] } }
+jobs:
+  p:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: |
+          H=https://staging-warujie.warujie-mtg.workers.dev
+          curl -s -o /dev/null -w "preview %{http_code} %{content_type}\n" $H/events_preview.json
+          curl -s $H/events_preview.json | head -c 150; echo
+          curl -s --compressed "$H/?view=events" | grep -c "eventsWithPreview" || true
