@@ -1,0 +1,21 @@
+# Throwaway probe for the card scan's accuracy (2026-12-12): never on main.
+name: Probe card scan
+on:
+  push:
+    branches: ['claude/project-thread-zh9026']
+    paths: ['probe_scan/fetch.py', '.github/workflows/probe-scan.yml']
+permissions: { contents: write }
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          ( python3 -u probe_scan/fetch.py ) > probe_scan/log.txt 2>&1 || true
+          tail -n 60 probe_scan/log.txt
+          du -sh probe_scan/out || true
+          git config user.name probe; git config user.email probe@users.noreply.github.com
+          git add probe_scan && git commit -m "probe result [skip ci]" && git push
