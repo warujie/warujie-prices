@@ -1,0 +1,16 @@
+name: Probe placeholder pictures
+on: push
+permissions: { contents: write }
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/probe-placeholder-pics'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          (python probe.py) > log.txt 2>&1 || true
+          cat log.txt; mv log.txt probe_out/ 2>/dev/null || true
+          git config user.name probe; git config user.email probe@users.noreply.github.com
+          git add probe_out && git commit -m "probe result [skip ci]" && git push
