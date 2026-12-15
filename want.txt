@@ -1,12 +1,18 @@
 Alaborn Zealot
-Paroxysm
 Stone-Tongue Basilisk
 Serpentine Basilisk
 Rock Basilisk
 Grotesque Hybrid
-Devastation
-Abomination
 Ogre Leadfoot
-Confessor
 Defiant Vanguard
 Retaliate
+Spring of Eternal Peace
+Fire Ambush
+Ember Shot
+Lightning Blast
+Bargain
+Nourish
+Volcanic Hammer
+Searing Wind
+Sacred Nectar
+Bee Sting
