@@ -1,10 +1,14 @@
 """Throwaway probe: how many database pictures are Scryfall placeholders, and the English pictures of some."""
-import json, os, time, urllib.request
+import json, os, time, urllib.request, urllib.error
 UA = {"User-Agent": "warujie.jp-probe/1.0 (layout mockups)", "Accept": "application/json", "Content-Type": "application/json"}
 def post(ids):
-    time.sleep(0.12)
-    req = urllib.request.Request("https://api.scryfall.com/cards/collection", data=json.dumps({"identifiers": ids}).encode(), headers=UA)
-    return json.load(urllib.request.urlopen(req, timeout=60))["data"]
+    for attempt in range(6):
+        time.sleep(0.6 + attempt * 3)
+        req = urllib.request.Request("https://api.scryfall.com/cards/collection", data=json.dumps({"identifiers": ids}).encode(), headers=UA)
+        try: return json.load(urllib.request.urlopen(req, timeout=60))["data"]
+        except urllib.error.HTTPError as e:
+            if e.code != 429: raise
+    raise RuntimeError("rate limited")
 ids = open("ids.txt").read().split()
 os.makedirs("probe_out", exist_ok=True)
 rows = []
