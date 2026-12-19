@@ -1,27 +1,8 @@
-# Throwaway probe: Scryfall JSON for Japanese placeholder printings + their English printings, and English art crops / normal pictures.
-import json, os, time, urllib.request
-UA = {"User-Agent": "warujie.jp-probe/1.0 (mockup check)", "Accept": "application/json"}
-def get(url, binary=False):
-    for k in range(5):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
-                b = r.read(); return b if binary else json.loads(b)
-        except Exception as e:
-            print("retry", url, e); time.sleep(2 + 3 * k)
-    return None
-os.makedirs("probe_out/jb/img", exist_ok=True)
-cards = {}
-for line in open("jbids.txt"):
-    ja, en = line.split()
-    for i in (ja, en):
-        time.sleep(0.15); c = get("https://api.scryfall.com/cards/" + i)
-        if c: cards[i] = c
-    e = cards.get(en)
-    if e and e.get("image_uris"):
-        for k in ("art_crop", "normal", "large"):
-            time.sleep(0.12); b = get(e["image_uris"][k], True)
-            if b:
-                d = f"probe_out/jb/img/{k}/front/{en[0]}/{en[1]}"; os.makedirs(d, exist_ok=True)
-                open(f"{d}/{en}.jpg", "wb").write(b)
-json.dump(cards, open("probe_out/jb/cards.json", "w"), ensure_ascii=False)
-print("cards", len(cards))
+import hashlib, urllib.request, gzip
+r = urllib.request.urlopen(urllib.request.Request("https://warujie.warujie-mtg.workers.dev/?v=73873d7e", headers={"User-Agent": "warujie.jp-probe/1.0 (publish check)", "Accept-Encoding": "gzip"}), timeout=60)
+b = r.read()
+if r.headers.get("Content-Encoding") == "gzip": b = gzip.decompress(b)
+import os; os.makedirs("probe_out", exist_ok=True)
+h = hashlib.sha256(b).hexdigest()
+open("probe_out/live_check.txt", "w").write(f"{h}\nexpected a2a8e45eb9fe6b5b6c23ccae7d656b8c810e1553240330eda3794c9e17f35a53\nmatch {h == 'a2a8e45eb9fe6b5b6c23ccae7d656b8c810e1553240330eda3794c9e17f35a53'}\nhas jaOverHtml {b'jaOverHtml' in b}\n")
+print(open("probe_out/live_check.txt").read())
