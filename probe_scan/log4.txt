@@ -1,0 +1,39 @@
+c9ed8b01-959a-47d6-891e-0abbdccf6e4f Armageddon prints 41 same art 20
+7e6b9b59-cd68-4e3c-827b-38833c92d6eb Atraxa, Praetors' Voice prints 16 same art 1
+958d71ff-c9f7-46f0-96ca-79e7f4d65a16 Elesh Norn, Grand Cenobite prints 17 same art 12
+0ff11a61-6fe3-4c70-aba8-417023a5e54e Nadu, Winged Wisdom prints 7 same art 2
+8abe0577-8fdb-4e4a-a871-01b21732c961 Shuko prints 3 same art 3
+a7ac5d98-805e-4212-be94-333a0c0c44a7 Brudiclad, Telchor Engineer prints 15 same art 11
+da989677-3647-46b8-aa56-b2cfb60f7a2a Pugnacious Hammerskull prints 7 same art 2
+b2d5ba45-8674-4428-89db-c2bbbf0bf5c5 Khalni Garden prints 15 same art 15
+2ef75cf3-30dc-4852-a6d1-1d6391fad022 Forgotten Ancient prints 35 same art 1
+a80ea391-54d1-4b61-95a3-f8deb4cbe842 Arclight Phoenix prints 11 same art 1
+711eea87-0fa3-46e0-a42b-fa5a86455f04 Shivan Dragon prints 72 same art 1
+f34be4b8-126d-4b5c-8ebb-23b5e5370012 Rekindling Phoenix prints 6 same art 6
+3b629793-0efb-4d60-9d82-38b7b400abfd Shard Phoenix prints 11 same art 5
+a7736614-cdd3-43bd-ab3e-461e3e24ed40 Warehouse Tabby prints 2 same art 2
+10b8d4c7-7553-4d76-b643-d98b80701e13 Gingerbrute prints 8 same art 4
+acb3e93c-a1d3-458f-b8c3-c426cd359fa4 Arboria prints 8 same art 2
+e88a2b71-c90d-4e16-99a3-93d11fe7a968 Poison Dart Frog prints 5 same art 5
+0ce678fa-6495-4857-b178-231c283b4514 Basking Capybara prints 2 same art 2
+b20eae3d-d0ff-42c3-a060-d06629506781 Inventory Management prints 6 same art 3
+af335eb3-f60a-44b3-a1ed-1e165f3e3605 Chalk Outline prints 2 same art 2
+e13d7600-0924-42eb-9d65-aa18548624a7 Prompto Argentum prints 8 same art 4
+80b8ee3d-4174-4f47-a533-a3db1e703382 Adorned Pouncer prints 7 same art 2
+4df579df-fdbb-418a-af2d-709e140ee569 Forge Anew prints 9 same art 2
+2d44bdd2-aa31-415a-be71-d9e98ef12334 Noctis, Prince of Lucis prints 9 same art 4
+5eb6626a-1e0a-438e-9e95-a1e86be6489d Devastating Summons prints 2 same art 2
+b28b4fe9-1a35-48c1-8818-f6f786b04e3e Automated Warfare System prints 2 same art 2
+776341cb-d2ec-423f-9250-92dc8bd8d503 Bitter Triumph prints 11 same art 2
+7e4931f4-f518-4200-aad4-4ac8acf202e5 Knockout Maneuver prints 6 same art 2
+2c6934b6-67c4-457a-ae8f-59914fd8f256 Hazoret the Fervent prints 6 same art 6
+730e39e6-c61d-48b5-8827-bfd952bf1be7 Omniscience prints 18 same art 3
+e84d146a-1c67-49df-b062-622794e45c42 Zack Fair prints 7 same art 1
+70113003-be5e-406a-9aec-cb480468c36d Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel prints 11 same art 2
+2bb2eda7-3b38-4c56-870f-c3218a1056f5 Snapcaster Mage prints 16 same art 1
+16e555f2-5aa8-4100-a036-eed48db0e84a Bone Saw prints 10 same art 3
+48daee9d-ddaf-410f-8c3a-12fa1064ab56 Ancient Copper Dragon prints 10 same art 2
+0eb11b2d-a397-48da-a0f3-9f0f83f42282 Tezzeret, Cruel Captain prints 6 same art 2
+c181d2a4-5959-4409-9bd3-ecedf8ec9516 Giant Octopus prints 10 same art 6
+89a6e876-0b00-4671-9652-766fd7ef9bf2 The Theorist, Jace Beleren prints 10 same art 3
+pictures 302
