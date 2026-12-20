@@ -1,0 +1,7 @@
+bulk cards 120313 art groups 54576 in 11 s
+list pool 5546 chosen 40
+promopack pool 2593 chosen 30
+prerelease pool 3546 chosen 30
+serialized pool 125 chosen 30
+foil7ed pool 350 chosen 20
+groups 150 printings 597 pictures 1194 in 400 s
