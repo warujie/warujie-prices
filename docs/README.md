@@ -16,7 +16,7 @@ public repositories on the free plan.
 
 | File | What it builds | Into | Source |
 |---|---|---|---|
-| [`build_prices.py`](../build_prices.py) | Price history, today's shop prices, lowest listings, offers with stock, price movers | `site/index.json`, `site/h/`, `site/q/`, `site/movers.json`, `site/cheap.json.gz`, `site/ids.json.gz` | Scryfall `default_cards` bulk file (TCGplayer USD, Cardmarket EUR), MTGJSON (history backfill, shop prices), TCGCSV and Cardmarket's price guide (lowest listings), Card Kingdom's and Mana Pool's public price lists, CardTrader's API, last night's ENNDAL GAMES data, today's PullVault data |
+| [`build_prices.py`](../build_prices.py) | Price history, today's shop prices, lowest listings, offers with stock, price movers, the European price check (with [`eu_check.py`](../eu_check.py)) | `site/index.json`, `site/h/`, `site/q/`, `site/movers.json`, `site/cheap.json.gz`, `site/eu.json.gz`, `site/ids.json.gz` | Scryfall `default_cards` bulk file (TCGplayer USD, Cardmarket EUR), MTGJSON (history backfill, shop prices), TCGCSV and Cardmarket's price guide (lowest listings), Card Kingdom's and Mana Pool's public price lists, CardTrader's API, last night's ENNDAL GAMES data, today's PullVault data |
 | [`shop_enndal.py`](../shop_enndal.py) | ENNDAL GAMES' in-stock singles in yen (Japan), read once a night; also matches them to printings for `build_prices.py` | `enndal.json.gz` (kept encrypted as an artifact, not published) | ENNDAL GAMES' shop pages, with the shop's permission |
 | [`shop_pullvault.py`](../shop_pullvault.py) | PullVault's in-stock singles in dollars (US), read once a day, each matched to its printing and checked against the listing's own photos | `pullvault.json.gz` (read by `build_prices.py` in the same run, not published) | pullvault.gg's singles page, with the shop's permission; Scryfall's search and card pictures |
 | [`build_combos.py`](../build_combos.py) | Commander combos per card | `site/c/` | Commander Spellbook's bulk file |
@@ -83,11 +83,30 @@ the token anywhere else.
    `--pullvault` (`add_offers()` in `shop_pullvault.py`: the listings already matched and checked
    there; without it, the published ones are kept for up to its `KEEP_DAYS`). The cheapest
    `LISTINGS_PER_FINISH` per market and finish are kept.
-6. Price movers (`movers()`): biggest rises and falls over 1, 7 and 30 days (`WINDOWS`), US and EU,
+   A lowest listing in a finish the printing was never made in (Scryfall's `finishes`: TCGplayer
+   and Cardmarket list a set's foils and non-foils as one product) is left out (`add_lows()`).
+6. **The European price check** (`eu_check.check()`, `apply_eu_check()`; the owner's report of
+   2026-12-23 that Shard Phoenix's European price was far too high). Cardmarket's trend price
+   (Scryfall's `eur`) follows a printing's recent sales, so a few odd sales can lift it far above
+   what copies sell for. Each printing's trend price and Cardmarket lowest offer, per finish, is
+   compared with the other figures known for it: Cardmarket's price guide (`avg`, `low`, `avg1`,
+   `avg7`, `avg30`: the whole guide rows are kept while the lows are read), the cheapest CardTrader
+   offer, and the US price at the ECB's dollar-to-euro rate (`usd_to_eur()`). A trend price more
+   than `RATIO` (3) times the middle of at least `MIN_FIGURES` (3) of them, and `MIN_GAP` (EUR 1)
+   above it, is replaced by that middle figure in today's history and in `cheap.json.gz`; a lowest
+   offer out of line the same way is taken out of `q/`. A trend price with no offer at or below it,
+   no CardTrader offer and no US price is marked "thin" (a handful of sales). Both lists go into
+   `eu.json.gz` for the site, which corrects Scryfall's live prices with it; `check.json`'s
+   `eu_check` gives the counts and the biggest replacements. On 2026-12-23's data: about 100
+   trend prices replaced (Waterfront District foil EUR 25.93 -> 0.22), about 830 thin (Shard
+   Phoenix's Japan Junior Tournament promo, EUR 154), and many lows in a finish that doesn't exist.
+   A thin price is never hidden: rare printings (serialized cards, Summer Magic) look the same in
+   the data. Tests: `python3 dev/test_eu_check.py`.
+7. Price movers (`movers()`): biggest rises and falls over 1, 7 and 30 days (`WINDOWS`), US and EU,
    for cards worth at least `MIN_PRICE_CENTS` that moved at least `MIN_CHANGE_CENTS`, ignoring
    one-day spikes and prices MTGJSON disagrees with.
-7. A self-check of the sources (`source_check()`), then `write_output()`.
-8. Each card's cheapest printing for deck prices, plus its lowest MTGO price in tix
+8. A self-check of the sources (`source_check()`), then `write_output()`.
+9. Each card's cheapest printing for deck prices, plus its lowest MTGO price in tix
    (`note_cheapest()` during the read, written as `cheap.json.gz`; see [data-formats.md](data-formats.md)).
 
 Daily values are kept for 120 days (`DAILY_DAYS`); older history keeps one value a week (Mondays),
