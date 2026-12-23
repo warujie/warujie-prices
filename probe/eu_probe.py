@@ -11,7 +11,7 @@ for name in ("products_singles_1.json", "products_nonsingles_1.json"):
         print(name, list(d.keys()), {k: (len(v) if isinstance(v, list) else v) for k, v in d.items()})
         lst = d.get("products") or []
         print("sample", lst[:2])
-        if "singles" in name:
+        if name.startswith("products_singles"):
             with gzip.open("probe/out/cm_products.json.gz", "wt") as fh:
                 json.dump(d, fh, separators=(",", ":"))
     except Exception as e:
