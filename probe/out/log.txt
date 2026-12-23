@@ -1,0 +1,4 @@
+reading https://data.scryfall.io/default-cards/default-cards-20261223100704.jsonl.gz
+120314 cards
+guide keys ['version', 'createdAt', 'priceGuides'] 130931
+sample {'idProduct': 1, 'idCategory': 1, 'avg': 0.08, 'low': 0.02, 'trend': 0.07, 'avg1': 0.05, 'avg7': 0.08, 'avg30': 0.07, 'avg-foil': 0.4, 'low-foil': 0.05, 'trend-foil': 0.35, 'avg1-foil': 0.3, 'avg7-foil': 0.32, 'avg30-foil': 0.35}
