@@ -1,0 +1,3 @@
+{"usd": null, "usd_foil": null, "usd_etched": null, "eur": null, "eur_foil": null, "tix": null}
+reading https://data.scryfall.io/all-cards/all-cards-20261223102322.jsonl.gz
+552385 cards; 8105 non-English with prices
