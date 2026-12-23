@@ -1,3 +1,4 @@
-{"usd": null, "usd_foil": null, "usd_etched": null, "eur": null, "eur_foil": null, "tix": null}
-reading https://data.scryfall.io/all-cards/all-cards-20261223102322.jsonl.gz
-552385 cards; 8105 non-English with prices
+products_singles_1.json ['version', 'createdAt', 'products'] {'version': 1, 'createdAt': '2026-12-23T11:14:07+0100', 'products': 125712}
+sample [{'idProduct': 1, 'name': "Altar's Light", 'idCategory': 1, 'categoryName': 'Magic Single', 'idExpansion': 45, 'idMetacard': 129, 'dateAdded': '2007-01-01 00:00:00'}, {'idProduct': 2, 'name': 'Arrest', 'idCategory': 1, 'categoryName': 'Magic Single', 'idExpansion': 45, 'idMetacard': 300, 'dateAdded': '2007-01-01 00:00:00'}]
+products_nonsingles_1.json ['version', 'createdAt', 'products'] {'version': 1, 'createdAt': '2026-12-23T11:14:09+0100', 'products': 5223}
+sample [{'idProduct': 200021, 'name': 'Time Spiral Gift Box', 'idCategory': 19, 'categoryName': 'Magic Theme Deck Display', 'idExpansion': 56, 'idMetacard': 0, 'dateAdded': '2007-01-01 00:00:00'}, {'idProduct': 200029, 'name': 'German Magic 1 Startgeld', 'idCategory': 38, 'categoryName': 'Magic Event Tickets', 'idExpansion': 0, 'idMetacard': 0, 'dateAdded': '2007-01-01 00:00:00'}]
