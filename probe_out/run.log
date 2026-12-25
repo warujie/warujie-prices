@@ -1,0 +1,7 @@
+FAIL robots_islandwalker.akazunoma.com.txt https://islandwalker.akazunoma.com/robots.txt HTTP Error 404: Not Found
+ok robots_tokyomtg.com.txt 0 https://tokyomtg.com/robots.txt
+ok robots_calendar.google.com.txt 36 https://calendar.google.com/robots.txt
+ok az.ics 2782333 https://calendar.google.com/calendar/ical/islandwalker4thedition%40gmail.com/public/basic.ics
+ok tmtg_cal.html 40139 https://tokyomtg.com/content.html?p=eventcalendar
+tokyomtg calendar ids: {'dG9reW9tdGcuY29tXzhlc2cxY3Ftc2JiZmZjNzRubjU3Z2xkYzE4QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20'}
+FAIL tmtg_0.ics https://calendar.google.com/calendar/ical/dG9reW9tdGcuY29tXzhlc2cxY3Ftc2JiZmZjNzRubjU3Z2xkYzE4QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20/public/basic.ics HTTP Error 404: Not Found
