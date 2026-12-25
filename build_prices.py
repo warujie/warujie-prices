@@ -61,6 +61,7 @@ import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 
+import eu_check
 import shop_enndal
 import shop_pullvault
 
@@ -514,13 +515,17 @@ def tcgplayer_lows(base, wanted):
     return lows
 
 
-def cardmarket_lows(source, wanted):
+def cardmarket_lows(source, wanted, rows=None, more=()):
     """Lowest Cardmarket offer (any condition or language) by product id:
-    {product id: [non-foil, foil]} in cents, from Cardmarket's price guide."""
+    {product id: [non-foil, foil]} in cents, from Cardmarket's price guide.
+    The guide's whole row of each product in `wanted` or `more` goes into
+    `rows` (for eu_check: average sale prices too)."""
     print("Reading Cardmarket's price guide...")
     lows = {}
     for r in fetch_json(source).get("priceGuides") or []:
         pid = r.get("idProduct")
+        if rows is not None and (pid in wanted or pid in more):
+            rows[pid] = r
         if pid not in wanted:
             continue
         vals = [cents(r.get("low")), cents(r.get("low-foil"))]
@@ -532,9 +537,14 @@ def cardmarket_lows(source, wanted):
     return lows
 
 
-def add_lows(quote_data, today, products, args):
-    """Adds "tcgplayer_low" and "cardmarket_low" to today's shop prices."""
+def add_lows(quote_data, today, products, args, finishes=None, guide=None, guide_more=()):
+    """Adds "tcgplayer_low" and "cardmarket_low" to today's shop prices. A
+    lowest listing in a finish the printing wasn't made in (Scryfall's
+    `finishes`, in `finishes` by id) is left out: shops list foils and
+    non-foils of a set under one product. Cardmarket's guide rows go into
+    `guide` (for the products of `products` and `guide_more`)."""
     quotes, currencies, qdate = quote_data or ({}, {}, today)
+    finishes = finishes or {}
     found = False
     for shop, currency, read, src, slot in (
             ("tcgplayer_low", "USD", tcgplayer_lows, args.tcgcsv or TCGCSV_BASE, 0),
@@ -545,19 +555,21 @@ def add_lows(quote_data, today, products, args):
                 if pid:
                     wanted.setdefault(pid, []).append((cid, i))
         try:
-            lows = read(src, wanted)
+            lows = read(src, wanted, guide, guide_more) if shop == "cardmarket_low" else read(src, wanted)
         except Exception as err:   # the daily update goes on without them
             print(f"  note: {shop} prices could not be read ({err}).")
             continue
         for pid, vals in lows.items():
             for cid, etched in wanted[pid]:
+                fin = finishes.get(cid)
                 row = quotes.setdefault(cid, {}).setdefault(shop, [None, None])
                 if etched:      # TCGplayer lists etched foils as their own product
                     if row[1] is None:
                         row[1] = vals[1] if vals[1] is not None else vals[0]
                 else:
-                    row[0] = vals[0] if vals[0] is not None else row[0]
-                    if vals[1] is not None:
+                    if eu_check.has_finish(fin, 0):
+                        row[0] = vals[0] if vals[0] is not None else row[0]
+                    if vals[1] is not None and eu_check.has_finish(fin, 1):
                         row[1] = vals[1]
         currencies[shop] = currency
         found = True
@@ -1057,11 +1069,21 @@ def build(args):
     products = {}   # Scryfall id -> ([TCGplayer product, etched product], Cardmarket product)
     cheap = {}      # card name -> [cheapest USD, cheapest EUR, MTG Arena rarity, cheapest MTGO tix] (for deck prices)
     by_number, by_name = {}, {}   # for matching ENNDAL GAMES' products: (set, number) and (set, name) -> printing
+    finishes = {}   # Scryfall id -> the finishes it was made in
+    eu_printings = {}   # Scryfall id -> (Cardmarket product, finishes, [usd, usd foil], [eur, eur foil]): for eu_check
     seen = priced = 0
     for card in iter_cards(source):
         seen += 1
+        p = card.get("prices") or {}
+        eur_pair = [cents(p.get("eur")), cents(p.get("eur_foil"))]
+        if eur_pair != [None, None] or card.get("cardmarket_id"):
+            usd_foil = cents(p.get("usd_foil"))
+            eu_printings[card["id"]] = (card.get("cardmarket_id"), card.get("finishes") or [],
+                                        [cents(p.get("usd")), usd_foil if usd_foil is not None else cents(p.get("usd_etched"))],
+                                        eur_pair)
         if card.get("lang", "en") != "en":
             continue
+        finishes[card["id"]] = card.get("finishes") or []
         note_cheapest(cheap, card)
         number_key = (card.get("set", ""), shop_enndal.number_key(card.get("collector_number", "")))
         first_name = card.get("name", "").split(" // ")[0]
@@ -1113,8 +1135,10 @@ def build(args):
         for cid in [cid for cid, series in shard.items() if all(v is None for s in series for v in s)]:
             del shard[cid]
 
+    guide = {}      # Cardmarket product -> its price guide row
     if args.lows != "never" and products:
-        quote_data = add_lows(quote_data, today, products, args)
+        quote_data = add_lows(quote_data, today, products, args, finishes, guide,
+                              {v[0] for v in eu_printings.values() if v[0]})
         if quote_data and any(k in quote_data[1] for k in ("tcgplayer_low", "cardmarket_low")) and LOWS_SOURCE not in sources:
             sources.append(LOWS_SOURCE)
     offers = None
@@ -1128,7 +1152,11 @@ def build(args):
             sources.append(ENNDAL_SOURCE)
         if "pullvault" in offers[2] and PULLVAULT_SOURCE not in sources:
             sources.append(PULLVAULT_SOURCE)
+    eu = eu_check.check(eu_printings, guide, (offers or ({},))[0], usd_to_eur(args))
+    apply_eu_check(eu, shards, idx, quote_data, cheap, eu_printings, info)
     check = source_check(dates, idx, shards, info, quote_data, ids)
+    check["eu_check"] = {"fixed": len(eu["fix"]), "thin": len(eu["thin"]), "lows_left_out": len(eu["drop_low"]),
+                         "examples": [dict(e, name=(info.get(e["id"]) or {}).get("n", "")) for e in eu["examples"]]}
     if offers:
         check["offers"] = {"as_of": offers[2], "printings": len(offers[0]), "rows": sum(len(r) for r in offers[0].values()),
                            "cardtrader_printings": sum(1 for r in offers[0].values() if any(x[0] == "ct" for x in r)),
@@ -1138,6 +1166,9 @@ def build(args):
     check["movers_top"] = {w: {m: {d: [f"{e['n']} ({e['s']}) {e['then']}->{e['now']} {e['pct']}%" for e in blk[m][d][:5]]
                                    for d in ("up", "down")} for m in MARKETS} for w, blk in mover_data.items()}
     write_output(args.out, today, dates, shards, mover_data, sources, tried, quote_data, ids, ids_date, offers)
+    size = write_gz(os.path.join(args.out, "eu.json.gz"), {"version": 1, "date": today, "fix": eu["fix"], "thin": eu["thin"]})
+    print(f"Wrote the European price check: {len(eu['fix'])} trend prices replaced, {len(eu['thin'])} from few sales, "
+          f"{len(eu['drop_low'])} lowest offers left out ({size / 1e3:.0f} kB)")
     finish_cheapest(cheap)
     cheap_rows = {n: v for n, v in cheap.items() if v[0] is not None or v[1] is not None or v[2] or v[3] is not None}
     size = write_gz(os.path.join(args.out, "cheap.json.gz"), {"version": 1, "date": today, "fields": ["usd", "eur", "arena", "tix"], "cards": cheap_rows})
@@ -1146,6 +1177,49 @@ def build(args):
     print(f"Wrote the cheapest printing's price of {len(cheap_rows)} cards ({size / 1e3:.0f} kB)")
     with open(os.path.join(args.out, "check.json"), "w", encoding="utf-8") as fh:
         json.dump(check, fh, ensure_ascii=False, indent=1)
+
+
+def usd_to_eur(args):
+    """The ECB's dollar-to-euro rate for eu_check, or None (tests, or no answer)."""
+    if args.bulk and not args.bulk.startswith("http"):
+        return None
+    try:
+        with http_get(FX_TO_EUR.format(cur="USD"), tries=2) as resp:
+            return float(json.load(resp)["rate"])
+    except Exception as err:
+        print(f"  note: no dollar-to-euro rate for the European price check ({err})")
+        return None
+
+
+def apply_eu_check(eu, shards, idx, quote_data, cheap, printings, info):
+    """Puts eu_check's answers into today's data: a replaced trend price into the
+    history (series 2 and 3) and into the card's cheapest price, and a lowest
+    Cardmarket offer that is out of line taken out of the shop prices."""
+    for sid, vals in eu["fix"].items():
+        series = (shards.get(sid[:2]) or {}).get(sid)
+        if series:
+            for slot, v in enumerate(vals):
+                if v is not None:
+                    series[2 + slot][idx] = v
+        name = (info.get(sid) or {}).get("n")
+        row = cheap.get(name) if name else None
+        if row:
+            for slot, v in enumerate(vals):
+                if v is not None:
+                    i = 1 if slot == 0 else 4   # cheapest non-foil euros; foil-only euros
+                    row[i] = v if row[i] is None else min(row[i], v)
+    quotes = (quote_data or ({},))[0]
+    for sid, slots in eu["drop_low"].items():
+        row = (quotes.get(sid) or {}).get("cardmarket_low")
+        if not row:
+            continue
+        for slot, drop in enumerate(slots):
+            if drop and slot < len(row):
+                row[slot] = None
+        while row and row[-1] is None:
+            row.pop()
+        if not row:
+            del quotes[sid]["cardmarket_low"]
 
 
 def steady(values, lo, hi):

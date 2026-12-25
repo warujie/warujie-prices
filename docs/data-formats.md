@@ -12,6 +12,7 @@ one small file instead of everything.
 | `h/<xx>.json.gz` | `build_prices.py` | `loadPriceShard()`, `drawPriceHistory()` |
 | `q/<xx>.json.gz` | `build_prices.py` | `loadQuoteShard()`, `loadCardQuotes()` |
 | `movers.json` | `build_prices.py` | `loadMovers()`, `renderMovers()` |
+| `eu.json.gz` | `build_prices.py` (`eu_check.py`) | `loadEuCheck()`, `sfJson()`, `euNoteHtml()` |
 | `cheap.json.gz` | `build_prices.py` | `loadCheapest()`, `deckCost()` (deck prices and Arena wildcards on the metagame tab and deck pages) |
 | `ids.json.gz` | `build_prices.py` | nobody (the builder's own cache: MTGJSON ids → Scryfall ids, kept a week) |
 | `c/index.json`, `c/<xx>.json.gz` | `build_combos.py` | `loadComboIndex()`, `loadComboShard()` |
@@ -162,6 +163,25 @@ MTGO printing (Scryfall's `prices.tix`, Cardhoarder's price, in hundredths of a 
 printings count here), or `null` when no MTGO printing has a price; added 2026-10-31 for the
 site's MTGO（tix）switch, so files from before have three fields. Excluded printings (the same rules as
 the rest of the build) don't count for `usd` and `eur`.
+
+## `eu.json.gz`: the European price check
+
+```json
+{"version": 1, "date": "2026-12-23",
+ "fix": {"<scryfall id>": [22, null]},
+ "thin": {"<scryfall id>": "f"}}
+```
+
+Made by `eu_check.check()` each day (see [README.md](README.md), step 6). `fix`: printings whose
+Cardmarket trend price (Scryfall's `eur`, `eur_foil`) is more than `RATIO` times the middle of the
+printing's other figures (Cardmarket's sale averages and lowest offer, CardTrader's cheapest
+offer, the US price in euros) and at least `MIN_GAP` cents above it: that middle figure in cents,
+non-foil then foil, `null` for a finish that was kept. `thin`: printings whose trend price rests on
+a handful of sales (no Cardmarket offer at or below it, no CardTrader offer, no US price), `n`
+non-foil, `f` foil. Ids are English printings, and the non-English ones Scryfall's
+`default_cards` holds because no English printing exists (Shard Phoenix's Japan Junior Tournament
+promo). The history (`h/`) and `cheap.json.gz` already carry the replaced prices; the site uses
+this file to correct the prices it reads live from Scryfall.
 
 ## `c/`: Commander combos
 
