@@ -1,0 +1,16 @@
+name: Probe shop calendars
+on: push
+permissions: { contents: write }
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/probe-shop-calendars'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          ( UA="WarujieEvents/1.0 (+https://warujie.jp; warujie.mtg@gmail.com)" python3 probe/fetch.py ) > run.log 2>&1 || true
+          mkdir -p probe_out; mv run.log probe_out/
+          git config user.name probe; git config user.email probe@users.noreply.github.com
+          git add probe_out && git commit -m "probe result [skip ci]" && git push
